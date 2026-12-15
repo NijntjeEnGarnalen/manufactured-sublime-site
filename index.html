@@ -657,7 +657,7 @@ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(f
 addEventListener('resize',()=>{parts=null;frame()});
 
 /* objects */
-const O=[['the book','hardcover, 21 × 13 in open','$65',''],['postcards','set of eight, 6 × 4 in','$18','o-postcards.jpg'],['bookmark','a scale bar in altitude, 2 × 8 in','$6','o-bookmark.jpg'],['poster','the sites of the book, 18 × 24 in','$30','o-poster.jpg']];
+const O=[['the book','hardcover, 21 × 13 in open','$65','o-book.jpg'],['postcards','set of eight, 6 × 4 in','$18','o-postcards.jpg'],['bookmark','a scale bar in altitude, 2 × 8 in','$6','o-bookmark.jpg'],['poster','the sites of the book, 18 × 24 in','$30','o-poster.jpg']];
 $('#objs').innerHTML=O.map((o,k)=>`<div class="obj rv" style="--dl:${(k*.18).toFixed(2)}s"><div class="sw">${o[3]?`<img src="${o[3]}" alt="${o[0]}" decoding="async" onload="this.classList.add('ld')">`:''}</div><div class="orow"><h3>${o[0]}</h3><span class="price">${o[2]}</span></div><p>${o[1]}</p><button class="pre" type="button" data-k="${k}">pre-order</button></div>`).join('');
 $$('#objs img').forEach(i=>{if(i.complete&&i.naturalWidth)i.classList.add('ld')});
 {const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px',threshold:.01});$$('.rv').forEach(el=>io.observe(el))}
