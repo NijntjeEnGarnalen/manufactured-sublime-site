@@ -704,7 +704,7 @@ $$('#objs img').forEach(i=>{if(i.complete&&i.naturalWidth)i.classList.add('ld')}
  function look(){const px=W*.06,py=H*.22;return M.map(m=>({x:px+m.x*(W-2*px),y:py+(1-m.y)*(H-py-H*.15)}))}
  function cause(){const g={};M.forEach((m,k)=>{const c=m.cause||'not stated';(g[c]=g[c]||[]).push(k)});const keys=ORDER.filter(c=>g[c]);
    const cols=W<700?2:4,rows=Math.ceil(keys.length/cols),cw=(W*.9)/cols,ch=(H*.66)/rows,out=[];this_labels=[];
-   keys.forEach((c,ci)=>{const ids=g[c].sort((a,b)=>M[a].x-M[b].x),n=ids.length,cx=W*.05+cw*(ci%cols)+cw/2,cy=H*.28+ch*Math.floor(ci/cols)+ch/2;
+   keys.forEach((c,ci)=>{const ids=g[c].sort((a,b)=>M[a].x-M[b].x),n=ids.length,cx=W*.05+cw*(ci%cols)+cw/2,cy=H*.2+ch*Math.floor(ci/cols)+ch/2;
      const q=Math.ceil(Math.sqrt(n*1.4)),cell=Math.min(S*.62,(cw*.86)/q),rq=Math.ceil(n/q);
      ids.forEach((k,j)=>{out[k]={x:cx+(j%q-(q-1)/2)*cell,y:cy+(Math.floor(j/q)-(rq-1)/2)*cell*.8,sc:.62}});
      this_labels.push({c,n,x:cx-(q-1)/2*cell-cell/2,y:cy-(rq-1)/2*cell*.8-cell*.6})});
