@@ -1,0 +1,912 @@
+<meta charset="utf-8">
+<title>The Manufactured Sublime</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a hushed book-launch site
+   IDEA a descent: the camera falls from 30 km onto one South Bay salt pond, through five real layers
+   PICTURE stacked aerials, each nested inside the last at true scale; five lines fly past at depth;
+   at the bottom the picture breaks into grains of salt and one halite cluster drops onto black
+   COLOUR the photo's own colour; page grey #e6e7e8, ink #231f20, black labels
+   TYPE Rational Display (Figtree fallback) for titles, Graphik (Inter fallback) for text
+   LAYOUT full-bleed bands, info as black labels pressed onto the image; phone: same, stacked */
+/* the book's separator: ÷ set in the custom "sublime" font draws as a triangle; used for that one character only */
+@font-face{font-family:"Sublime Sep";src:url(data:font/otf;base64,T1RUTwAJAIAAAwAQQ0ZGII3IOeoAAAQ4AAAC309TLzJoLoUlAAACFAAAAGBjbWFwRpLhWQAAA6QAAAByaGVhZDEU9wwAAACkAAAANmhoZWEIaANXAAAB8AAAACRobXR4nu4AgQAAANwAAAESbWF4cABFUAAAAACcAAAABm5hbWUTSTMUAAACdAAAATBwb3N0/58AMgAABBgAAAAgAABQAABFAAAAAQAAAAEAAJaXl3RfDzz1AAMD6AAAAADnI9noAAAAAOcj2egAJP84A5IDIAAAAAcAAgAAAAAAAAH0AF0AyAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAADtgAkACQAAAABAAAD6P84AMgDtgAkACQDkgABAAAAAAAAAAAAAAAAAAAARAAEAlsBkAAFAAgCigJYAAAASwKKAlgAAAFeADIA+gAAAAAAAAAAAAAAAAAAAAMAAABAAAAAAAAAAABVS1dOAMAAICJgAyD/OADIA+gAyAAAAAEAAAAAAfQCvAAAACAAAAAAAAgAZgADAAEECQABAA4AAAADAAEECQACAA4ADgADAAEECQADADQAHAADAAEECQAEAB4AUAADAAEECQAFAD4AbgADAAEECQAGAB4ArAADAAEECQAQAA4AAAADAAEECQARAA4ADgBzAHUAYgBsAGkAbQBlAFIAZQBnAHUAbABhAHIAMQAuADAAMAAwADsAVQBLAFcATgA7AHMAdQBiAGwAaQBtAGUALQBSAGUAZwB1AGwAYQByAHMAdQBiAGwAaQBtAGUAIABSAGUAZwB1AGwAYQByAFYAZQByAHMAaQBvAG4AIAAxAC4AMAAwADAAOwBHAGwAeQBwAGgAcwAgADMALgA1ACAAKAAzADUAMQAyACkAcwB1AGIAbABpAG0AZQAtAFIAZQBnAHUAbABhAHIAAAACAAAAAwAAABQAAwABAAAAFAAEAF4AAAASABAAAwACACAALgA5AFoAegCgAPciYP//AAAAIAAsADAAQQBhAKAA9yJg////4QAAAAb/wf+7/2H/TN3kAAEAAAAQAAAAAAAAAAAAAAAAAAAAQQBCAEAAAAADAAAAAAAA/5wAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAQAEAgABAQEQc3VibGltZS1SZWd1bGFyAAEBASP4DwD4HAH4HQL4GAT7EQwDr/tc+ib5tAX3BA/3HRGr+T8SAAMBAQkaKW5vdGVxdWFsY29weXJpZ2h0IG1pc3NpbmdzdWJsaW1lIFJlZ3VsYXIAAAEAAQAAIhkAQhkAEQkADwAADQEAnwABhwAARQIAAQEAAQMBBAEFAQYBBwEIAQkBCgELAQwBDQEOAQ8BEAERARIBEwEUARUBFgEXARgBGQEaARsBHAEdAR4BHwEgASEBIgEjASQBJQEmAScBKAEpASoBKwEsAS0BLgEvATABMQEyATMBNAE1ATYBNwE4ATkBOgE7ATwBPQE+AT8BQAFBAUIBQwFEAWUBlPzB+1zQrLqsoqy6rMeso8OhraKssHCmrKatr62lrLCszhLo1UHWQPcg+yD3Yyesavdm+yOsavcjPtgT/78V+C75tBX70f5899EGPvfSFfsF+zr3BQcTEAAg9xlqFRMQAAgnXAYTGgAh7was95EV+wUHEw4BFPs69wWsO++6BhMGAEJqdGnDBhMDYQXv9w4VJ/s6rfcZzQesxxUTAaEFaklFJ6zNsEmsBxMAEEDN7BUTABAQamcGEwA4QawGrdEVRc1pBxMALwH7OvMG9zr3FRVqSWbNavs6rAcT4AaBzbBKrAb3Of2DFWprB0VcBfFqBhPgAQD7OqwG0boFRawGDv3tDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OIIv3IgGv+gIgCvxM9yIVTlq7yMi8u8jKvFtOTlpbTB8OIIvW9wP3FgH4LfcZIAr7F9YV/PwG98j4oQX8MgSwqaivr22oZmdtbmdnqW6vHw57m/iIm/dMm9+bBvtsmwceoDf/DAmLDAv47BT6tRWrEwABAQEQA/hv+YEV/Ev9gQX6AgYLAA==) format("opentype");unicode-range:U+00F7}
+:root{color-scheme:light;--pg:#e6e7e8;--ink:#231f20;--mute:#5d5e60;--hair:#bfc0c2;--d:"Sublime Sep","Rational Display","Rational Display DEMO","Rational",Figtree,"Helvetica Neue",Arial,sans-serif;--t:"Sublime Sep",Graphik,"Graphik Web",Inter,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:#000}
+body{margin:0;background:var(--pg);color:var(--ink);font:16px/1.5 var(--t);overflow-x:clip}
+[hidden]{display:none!important}
+a{color:inherit}
+/* no widows: every paragraph ends on at least two words */
+p,li,figcaption,h1,h2,h3,.lab{text-wrap:pretty}
+.big,h2{text-wrap:balance}
+/* the cursor is the book's separator, ÷ set in the sublime font, inverted against whatever lies under it */
+html.hascur,html.hascur body,html.hascur a,html.hascur button,html.hascur label,html.hascur summary,html.hascur [role=button],html.hascur #mosaic i{cursor:none}
+html.hascur input,html.hascur textarea{cursor:text}
+#cur{position:fixed;left:0;top:0;z-index:99;pointer-events:none;color:#fff;mix-blend-mode:difference;font:400 19px/1 "Sublime Sep",Graphik,Inter,sans-serif;opacity:0;will-change:transform}
+#cur b{display:block;font-weight:400;transform:translate(-50%,-52%);transition:transform .25s cubic-bezier(.16,1,.3,1)}
+#cur.big b{transform:translate(-50%,-52%) scale(1.45)}
+
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.d{font-family:var(--d);font-weight:600;letter-spacing:-.035em;line-height:.88;text-transform:lowercase;margin:0}
+.lab{display:inline-block;background:#000;color:#fff;font:500 14px/1.15 var(--t);padding:4px 7px 3px;margin:0 0 3px}
+/* descent */
+#descent{height:1100vh;position:relative;background:#000}
+#stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#000}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lay{position:absolute;inset:0;transform-origin:var(--o);opacity:0}
+.lay img{object-position:var(--o)}
+.lay.base{opacity:1}
+.lay:not(.base):not(.full) img{-webkit-mask-image:radial-gradient(ellipse 62% 62% at var(--o),#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 62% 62% at var(--o),#000 45%,transparent 100%)}
+.line{position:absolute;z-index:3;left:0;right:0;top:50%;margin:0;padding:0 max(5vw,20px);text-align:center;color:#fff;font:600 clamp(26px,4.4vw,60px)/1.05 var(--d);letter-spacing:-.025em;opacity:0;text-shadow:0 1px 24px rgba(0,0,0,.4);will-change:transform,opacity}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
+#gl{position:absolute;left:50%;top:50%;width:min(100vw,1200px);height:100vh;height:100svh;transform:translate(-50%,-50%);opacity:0;pointer-events:none}
+#gl canvas{width:100%!important;height:100%!important;display:block}
+#track{position:absolute;right:max(24px,env(safe-area-inset-right,0px));top:16%;bottom:16%;width:1px;background:rgba(255,255,255,.35)}
+#mark{position:absolute;left:-12px;width:25px;height:1px;background:#fff;top:0}
+#hint{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom,0px));text-align:center;color:#fff;font:500 13px var(--t);opacity:.8;transition:opacity .6s}
+#skip{position:absolute;left:max(5vw,16px);top:calc(14px + env(safe-area-inset-top,0px));color:#fff;font:500 13px var(--t);text-decoration:none;opacity:.75}
+#credit{position:absolute;left:max(5vw,16px);bottom:calc(12px + env(safe-area-inset-bottom,0px));color:rgba(255,255,255,.62);font:400 11px/1.3 var(--t);max-width:60vw}
+#land{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:calc(9svh + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;color:#fff}
+#land h1{font-size:min(17svh,15vw);line-height:.84;margin:0 auto}
+@media(min-width:701px){#land .meta{position:absolute;left:0;bottom:calc(9svh + env(safe-area-inset-bottom,0px))}}
+@media(max-width:700px){#land .meta{margin-top:28px}}
+#stage #land .meta{position:relative;z-index:1}
+#land{padding-top:calc(64px + env(safe-area-inset-top,0px))}
+#land{opacity:1!important;justify-content:center!important}
+#land .tt span,#land .meta{opacity:0;transition:opacity 1.8s cubic-bezier(.4,0,.2,1)}
+#land.show .tt span,#land.show .meta{opacity:1}
+#land.show .meta{letter-spacing:0}
+#land.show .tt span:nth-child(1){transition-delay:.1s}
+#land.show .tt span:nth-child(2){transition-delay:.55s}
+#land.show .tt span:nth-child(3){transition-delay:1s}
+#land.show .tt span:nth-child(4){transition-delay:1.45s}
+#land.show .meta{transition-delay:2.1s}
+@media(prefers-reduced-motion:reduce){#land .tt span,#land .meta{transition:opacity .4s}}
+.tt span{display:block;white-space:nowrap;width:max-content}
+.tt .t1{margin-left:auto;margin-bottom:var(--g1,.37em)}
+.tt span:last-child{margin-left:auto}
+.tt .t3{padding-left:.85em;margin-bottom:var(--g2,.58em)}
+#land .meta{margin-top:22px}
+#land .lab{background:#fff;color:#000}
+@media(max-width:700px){#gl{width:100vw}#credit{max-width:46vw}}
+/* loading: black, the title small, a hairline that fills as the descent's pictures arrive */
+#load{position:fixed;inset:0;z-index:20;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s ease}
+#load.out{opacity:0;pointer-events:none}
+#load .d{font-size:clamp(22px,2.6vw,34px);opacity:.9}
+#bar{width:min(220px,50vw);height:1px;background:rgba(255,255,255,.2)}
+#bar i{display:block;height:100%;width:100%;background:#fff}
+#altv{margin:0;font:400 14px/1 var(--t);font-variant-numeric:tabular-nums;color:rgba(255,255,255,.75);letter-spacing:.02em}
+/* nav + counter */
+nav.top{position:fixed;top:0;right:0;z-index:9;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-left:16px;opacity:0;pointer-events:none;transition:opacity .5s}
+nav.top.on{opacity:1;pointer-events:auto}
+nav.top a{background:#000;color:#fff;text-decoration:none;font:500 13px/1 var(--t);padding:5px 7px 4px}
+nav.top a:hover,nav.top a:focus-visible{background:#fff;color:#000}
+#cost{position:fixed;z-index:9;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));font:400 12px/1.3 var(--t);font-variant-numeric:tabular-nums;color:rgba(255,255,255,.62);text-align:right;transition:color .4s}
+#cost,#cost.ink{color:#fff;mix-blend-mode:difference}
+#cost button{all:unset;cursor:pointer;padding:0 2px}
+#cost button:focus-visible{outline:1px solid currentColor}
+#why{position:fixed;z-index:9;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(36px + env(safe-area-inset-bottom,0px));width:min(320px,calc(100vw - 32px));background:#000;color:#fff;font:400 13px/1.45 var(--t);padding:12px 14px}
+#why p{margin:0 0 8px}#why p:last-child{margin:0;color:#aaa}
+/* bands */
+.bleed{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:#000}
+.bleed .ph{object-position:var(--op,50% 50%);transform:scale(var(--z,1));transform-origin:var(--op,50% 50%)}
+.bleed .over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding-block:72px calc(40px + env(safe-area-inset-bottom,0px))}
+.big{font-size:clamp(34px,4.6vw,74px);color:#fff;max-width:16ch}
+.text{padding-block:clamp(48px,7vw,104px);border-bottom:1px solid var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px clamp(32px,6vw,96px);max-width:1240px;margin:0 auto}
+.cols h2{font-size:clamp(48px,7vw,104px)}
+/* first line of the prose sits on the heading's x-height, whatever the size */
+.cols>.prose{padding-top:calc(clamp(48px,7vw,104px)*.232 - clamp(17px,1.35vw,20px)*.54)}
+.concept-cols>.prose{padding-top:0}
+@media(max-width:700px){.cols>.prose{padding-top:0}}
+.prose p{margin:0 0 1.1em;font-size:clamp(17px,1.35vw,20px);line-height:1.48;max-width:36em}
+.prose p:first-child{font-size:clamp(17px,1.35vw,20px);line-height:1.48}
+.concept-cols{grid-template-columns:minmax(0,1fr)}
+.concept-cols .prose{max-width:42em}
+.concept-cols .prose p,.concept-cols .prose p:first-child{font-size:clamp(17px,1.35vw,20px);line-height:1.48}
+.sig{color:var(--mute);font-size:14px}
+/* symposium */
+.sym .over{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.sym h2{font-size:clamp(96px,17vw,260px);color:#fff}
+.right{display:flex;flex-direction:column;align-items:flex-end}
+.spk .lab{display:table}
+.spin{height:260vh;position:relative}
+.sym .bleed{background:#000;color:#fff;position:sticky;top:0}
+.sym .bleed .ph{opacity:0;filter:brightness(.82)}
+.sym .bleed .ph.fx{position:fixed;z-index:0}
+.sym .bleed .over{z-index:1}
+.sym #ok{color:#fff;text-shadow:0 1px 8px #000}
+.sym input{outline:none}
+.ruler{position:absolute;left:max(5vw,16px);top:calc(96px + env(safe-area-inset-top,0px));bottom:calc(64px + env(safe-area-inset-bottom,0px));width:min(46vw,460px)}
+.ruler .ticks{position:absolute;left:0;top:0;bottom:0;width:28px;border-left:.5px solid #fff}
+.ruler .ticks i{position:absolute;left:0;width:4px;height:.5px;background:#fff;opacity:.55}
+.ruler .ticks i.f{width:8px;height:.75px;opacity:.75}
+.ruler .ticks i.q{width:13px;height:1px;opacity:1}
+.ruler .ticks i.h{width:22px;height:1.5px;opacity:1}
+.ruler ol{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.ruler li{position:absolute;left:0;display:flex;align-items:center;gap:0;transform:translateY(-50%);white-space:nowrap;font:400 15px/1 var(--t);color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5);opacity:0;transition:opacity 1.2s ease}
+.ruler li.on{opacity:1}
+.ruler{opacity:0}
+.ruler.fx{position:fixed;z-index:2}
+.ruler li::before{content:"";width:40px;height:.5px;background:#fff;margin-right:12px}
+.ruler time{font-variant-numeric:tabular-nums;color:rgba(255,255,255,.7);width:3.2em}
+.sym .right .lab{background:#fff;color:#000}
+.sym .over{justify-content:flex-end!important}
+@media(max-width:700px){.ruler{width:auto;right:16px;top:calc(72px + env(safe-area-inset-top,0px));bottom:50%}.ruler li{font-size:13px}.ruler li::before{width:24px;margin-right:8px}.sym .right{margin-left:auto}}
+
+form{display:flex;gap:4px;margin-top:10px;flex-wrap:wrap;justify-content:flex-end}
+input{font:16px var(--t);padding:8px 10px;border:0;background:#fff;color:#000;width:min(240px,60vw)}
+button.go{font:500 15px var(--t);border:0;background:#000;color:#fff;padding:8px 14px;cursor:pointer}
+button.go:hover{background:#fff;color:#000;outline:1px solid #000}
+#ok{color:#fff;font-size:13px;margin:8px 0 0;min-height:1.3em;text-align:right;text-shadow:0 1px 8px #000}
+/* objects */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px;max-width:1240px;margin:clamp(40px,5vw,64px) auto 0}
+.obj .sw{aspect-ratio:4/5;background:#d6d7d9;overflow:hidden}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1.6s cubic-bezier(.22,.61,.36,1),transform 1.8s cubic-bezier(.22,.61,.36,1);transition-delay:var(--dl,0s);will-change:opacity,transform}
+.rv.in{opacity:1;transform:none}
+.obj .sw img{opacity:0;transition:opacity 1.4s ease}.obj .sw img.ld{opacity:1}
+@media(prefers-reduced-motion:reduce){.rv{transform:none;transition:opacity .4s}}
+.obj .sw img{width:100%;height:100%;object-fit:cover;display:block}
+.obj h3{font:500 15px/1.3 var(--t);margin:10px 0 2px}
+.obj p{margin:0;color:var(--mute);font-size:14px}
+.orow{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.price{font:500 15px var(--t);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pre{margin-top:10px;font:500 14px var(--t);border:0;background:#000;color:#fff;padding:7px 12px}
+.pre:hover{background:#b03a4e}
+.pre:disabled{background:transparent;color:#000;outline:1px solid #000}
+/* cart (prototype: kept in this browser, no payment) */
+nav.top button.cartb{all:unset;background:#000;color:#fff;font:500 13px/1 var(--t);padding:5px 7px 4px;font-variant-numeric:tabular-nums}
+nav.top button.cartb:hover,nav.top button.cartb:focus-visible{background:#fff;color:#000}
+#scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .4s}
+#scrim.on{opacity:1;pointer-events:auto}
+#cart{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(420px,100vw);background:var(--pg);color:var(--ink);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .55s cubic-bezier(.22,.61,.36,1);padding:calc(18px + env(safe-area-inset-top,0px)) 20px calc(18px + env(safe-area-inset-bottom,0px))}
+#cart.on{transform:none}
+#cart .chd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:18px}
+#cart h2{font-size:56px}
+.cx{all:unset;font:500 13px/1 var(--t);background:#000;color:#fff;padding:5px 7px 4px}
+.cx:hover,.cx:focus-visible{background:#fff;color:#000;outline:1px solid #000}
+#cartItems{flex:1;overflow:auto;border-top:.5px solid var(--ink)}
+#cartItems .empty{color:var(--mute);font-size:14px;margin:14px 0}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:12px 0;border-bottom:.5px solid var(--hair);font-size:14px}
+.ci .th{width:64px;aspect-ratio:4/5;background:#000 center/cover no-repeat}
+.ci .th.card{background-size:contain}
+.ci b{font-weight:500;display:block}
+.ci .sub{color:var(--mute);font-size:13px}
+.ci .q{display:flex;align-items:center;gap:8px;margin-top:6px}
+.ci .q button:not(.rm){all:unset;width:20px;height:20px;text-align:center;line-height:19px;border:.5px solid var(--ink);font:500 13px var(--t)}
+.ci .q button:not(.rm):hover{background:#000;color:#fff}
+.ci .rm{all:unset;font-size:12px;color:var(--mute);text-decoration:underline;margin-left:12px}
+.ci .pr{font-variant-numeric:tabular-nums;font-weight:500}
+.tot{border-top:.5px solid var(--ink);padding-top:12px;font-size:14px;font-variant-numeric:tabular-nums}
+.tot div{display:flex;justify-content:space-between;margin:2px 0}
+.tot .gt{font-weight:500;font-size:16px;margin-top:6px}
+.tot select{font:400 14px var(--t);background:transparent;border:0;border-bottom:.5px solid var(--ink);color:inherit;padding:2px 0;border-radius:0}
+.cgo{width:100%;margin-top:14px;font:500 15px var(--t);border:0;background:#000;color:#fff;padding:11px 14px}
+.cgo:hover{background:#b03a4e}
+.cgo:disabled{background:var(--hair);color:var(--mute)}
+#co{display:flex;flex-direction:column;gap:10px;font-size:14px}
+#co label{display:flex;flex-direction:column;gap:2px;color:var(--mute);font-size:12px}
+#co input{font:400 15px var(--t);color:var(--ink);background:transparent;border:0;border-bottom:.5px solid var(--ink);padding:6px 0;border-radius:0;outline:none}
+#co input:focus{border-bottom-width:1.5px}
+#co .back{all:unset;font-size:13px;text-decoration:underline;color:var(--mute);align-self:flex-start}
+.cnote{color:var(--mute);font-size:12px;margin:10px 0 0}
+#done p{margin:0 0 10px;font-size:15px}
+#done .cnote{font-size:12px}
+.pre.added{background:#b03a4e}
+@media(prefers-reduced-motion:reduce){#cart,#scrim{transition:none}}
+#objNote{max-width:1240px;margin:14px auto 0;color:var(--mute);font-size:14px;min-height:1.4em}
+/* field guide */
+#guide{position:relative;height:calc(100vh + 40px);height:calc(100svh + 40px);min-height:600px;background:#000;color:#fff;overflow:hidden}
+#fgc{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fghead{position:absolute;left:0;right:0;top:calc(clamp(48px,8vh,92px) + env(safe-area-inset-top,0px));display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;pointer-events:none}
+.fghead h2{font-size:clamp(36px,4.4vw,64px);color:#fff;margin:0}
+.fghead .tog{pointer-events:auto;margin-bottom:6px}
+#guide .tog button{border-color:#fff;color:#fff;background:transparent}
+#guide .tog button[aria-pressed=true]{background:#fff;color:#000}
+#fgNote{position:absolute;left:0;bottom:calc(22px + env(safe-area-inset-bottom,0px));margin:0;line-height:1.4;max-width:640px;font-size:13px;color:rgba(255,255,255,.72);pointer-events:none}
+#fgInfo{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:3px;transform:translateY(-100%);transition:opacity .9s ease;pointer-events:none}
+#fgInfo .lab{background:#fff;color:#000;margin:0}
+/* field guide preview */
+.fg-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto 20px}
+.tog{display:flex;gap:4px}
+.tog button{font:500 13px var(--t);border:1px solid #000;background:transparent;color:#000;padding:5px 8px;cursor:pointer}
+.tog button[aria-pressed=true]{background:#000;color:#fff}
+#mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;max-width:1240px;margin:0 auto}
+#mosaic i{aspect-ratio:1;background:#000 url(salt.jpg) no-repeat;background-size:1100%;display:block}
+.small{max-width:1240px;margin:14px auto 0;color:var(--mute);font-size:14px}
+/* concept: the picture holds still; the sentence leaves, the text rises on the right */
+.cpin{position:relative;height:320vh;background:#000}
+.cstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.cstage::before{content:"";position:absolute;inset:0;background:#000;opacity:var(--dk,0);z-index:2;pointer-events:none}
+.cstage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.5) 100%);pointer-events:none;opacity:var(--sh,0)}
+.cquote{position:absolute;left:0;right:0;bottom:0;padding-bottom:calc(48px + env(safe-area-inset-bottom,0px));z-index:1}
+.ctext{position:absolute;z-index:1;right:max(5vw,16px);bottom:calc(64px + env(safe-area-inset-bottom,0px));width:min(520px,44vw);color:#fff}
+.ctext p{margin:0 0 1em;font-size:clamp(17px,1.35vw,20px);line-height:1.48;opacity:0;transform:translateY(40px);text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.ctext .sig{color:rgba(255,255,255,.8);margin:0}
+@media(max-width:700px){.ctext{left:max(5vw,16px);width:auto;bottom:calc(40px + env(safe-area-inset-bottom,0px))}.cstage::after{background:rgba(0,0,0,.45)}}
+/* postcard */
+.pcwrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1240px;margin:clamp(32px,4vw,56px) auto 0;transition:opacity .3s}
+.pcwrap figure{margin:0}
+.pc{position:relative;aspect-ratio:3/2;background:#ddd}
+.pc svg{width:100%;height:100%;display:block}
+.pc::after{content:"";position:absolute;inset:0;background:#f4f2ee;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.pc svg{transition:filter 1.4s ease}
+.pcwrap.evap .pc svg{filter:blur(6px) grayscale(1) brightness(1.4)}
+.pcwrap.evap .pc::after{opacity:.85}
+.pcwrap.evap{opacity:0;transition:opacity 1.4s ease 1.1s}
+.pcwrap.empty .pc{background:transparent;outline:1px dashed var(--hair)}
+.pcwrap figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.pcbtn{max-width:1240px;margin:18px auto 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button.ghost{font:500 15px var(--t);border:1px solid #000;background:transparent;color:#000;padding:8px 14px;cursor:pointer}
+button.ghost:hover{background:#000;color:#fff}
+#pcNote{margin:0 0 0 8px;color:var(--mute);font-size:14px}
+@media(max-width:820px){.pcwrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#000;color:#fff;padding-block:56px calc(64px + env(safe-area-inset-bottom,0px))}
+footer .ftop{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}
+footer .ftitle{font-size:clamp(28px,2.6vw,40px);line-height:.92;letter-spacing:-.02em;color:#fff;margin:0;text-align:left}
+footer .ftitle span{display:block}
+footer .fup{font-size:14px;color:#bbb;text-decoration:none;border-bottom:1px solid #555}
+footer .fup:hover,footer .fcols a:hover{color:#fff;border-color:#fff}
+footer .fcols{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,max-content) minmax(0,22em);gap:32px clamp(28px,3vw,48px);align-items:start}
+footer h4{font:500 13px/1.2 var(--t);color:#fff;margin:0 0 7px}
+footer p{margin:0 0 2px;font-size:11px;line-height:1.3;color:#aaa}
+footer .fcols p.ftitle{font-size:clamp(28px,2.6vw,40px);line-height:.92}
+footer .fcols a{color:#aaa;text-decoration:none}
+footer .fbot{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;border-top:1px solid #333;margin-top:clamp(40px,5vw,64px);padding-top:16px}
+footer .fbot .fup{font-size:12px;color:#bbb}
+footer .fbot p{font-size:12px;color:#888;margin:0}
+@media(max-width:1000px){footer .fcols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){footer .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}footer .ftitle{grid-column:1/-1}}
+@media(max-width:480px){footer .fcols{grid-template-columns:1fr}}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#mosaic{grid-template-columns:repeat(8,minmax(0,1fr))}.right{align-items:flex-start}form{justify-content:flex-start}#ok{text-align:left}}
+@media(prefers-reduced-motion:reduce){#mosaic i{transition:none!important}}
+</style>
+
+<div id="cur" aria-hidden="true"><b>÷</b></div>
+<div id="load"><p class="d">the manufactured sublime</p><p id="altv" aria-live="off">110,172 m</p><div id="bar"><i></i></div></div>
+<nav class="top" id="nav" aria-label="Sections"><a href="#concept">concept</a><a href="#symposium">symposium</a><a href="#objects">objects</a><a href="#guide">field guide</a><button class="cartb" type="button" data-cart aria-label="Open cart">cart (<span data-count>0</span>)</button></nav>
+
+<div id="scrim"></div>
+<aside id="cart" aria-label="Cart" aria-hidden="true">
+  <div class="chd"><h2 class="d">cart</h2><button class="cx" type="button" data-close>close</button></div>
+  <div id="cartView" style="display:contents">
+    <div id="cartItems"></div>
+    <div class="tot">
+      <div><span>Subtotal</span><span id="cSub">$0</span></div>
+      <div><span>Delivery <select id="cDel" aria-label="Delivery"><option value="pickup">pick up at Field Book, Dec.11</option><option value="ship">ship after the release, $6</option></select></span><span id="cShip">free</span></div>
+      <div class="gt"><span>Total</span><span id="cTot">$0</span></div>
+      <button class="cgo" id="cGo" type="button">checkout</button>
+      <p class="cnote">A prototype: orders stay in this browser and no payment is taken.</p>
+    </div>
+  </div>
+  <form id="co" hidden novalidate>
+    <button class="back" type="button" id="coBack">back to cart</button>
+    <label>Name<input id="coName" autocomplete="name" required></label>
+    <label>Email<input id="coEmail" type="email" autocomplete="email" required></label>
+    <label id="coAddrL">Shipping address<input id="coAddr" autocomplete="street-address"></label>
+    <p class="cnote" id="coErr" aria-live="polite"></p>
+    <button class="cgo" type="submit" id="coPlace">place pre-order</button>
+    <p class="cnote">No card is asked for. This only notes the order on this page.</p>
+  </form>
+  <div id="done" hidden></div>
+</aside>
+
+<section id="descent" aria-label="Descent">
+  <div id="stage">
+    <div class="lay base" style="--o:59.9% 48.2%" data-a="110172"><img class="ph" src="d0.jpg" alt="The San Francisco Bay Area from orbit; at its southern tip, a small patch of coloured salt ponds."></div>
+    <div class="lay" style="--o:59.9% 48.2%" data-a="30000"><img class="ph" src="d1.jpg" alt=""></div>
+    <div class="lay" style="--o:59.9% 48.2%" data-a="8000"><img class="ph" src="d2.jpg" alt=""></div>
+    <div class="lay" style="--o:59.9% 48.2%" data-a="2000"><img class="ph" src="d3.jpg" alt=""></div>
+    <div class="lay" style="--o:59.9% 48.2%" data-a="500"><img class="ph" src="d4.jpg" alt=""></div>
+    <div class="lay full" style="--o:50% 50%" data-a="0"><img class="ph" src="d5.jpg" alt="Close up, pink brine drying into a white crust of salt."></div>
+    <p class="line">From here, it looks intended.</p>
+    <p class="line">Lines too straight to be rivers.</p>
+    <p class="line">A fence. A pump. The smell of salt.</p>
+    <p class="line">A color no one chose.</p>
+    <p class="line">Up close, it was never a picture.</p>
+    <canvas id="dust"></canvas>
+    <div id="gl" aria-hidden="true"></div>
+    <div id="land" class="gut"><h1 class="d tt" aria-label="the manufactured sublime"><span class="t1" aria-hidden="true">the</span><span aria-hidden="true">manu</span><span class="t3" aria-hidden="true">factured</span><span aria-hidden="true">sublime</span></h1></div>
+    <div id="track" aria-hidden="true"><div id="mark"></div></div>
+    <a id="skip" href="#concept">skip the descent</a>
+    <div id="hint">scroll to descend</div>
+    <div id="credit">Imagery: NASA Earth Observatory (Landsat 8) ÷ Google Earth ÷ close-up: thefullonmonet, Pexels</div>
+  </div>
+</section>
+
+<section id="concept" class="cpin">
+  <div class="cstage">
+    <img class="ph" src="salt.jpg" alt="Evaporation ponds at the Great Salt Lake from the International Space Station: red, pale green and yellow ponds beside the lake.">
+    <div class="cquote gut"><p class="d big">the further away we stand, the more beautiful the scars become.</p></div>
+    <div class="ctext"><p>From above, these places are beautiful. Pink and red salt ponds, perfect green circles, fields cut into neat grids, a blue canal cutting through the desert, a mountain opened into terraces. Seen through an aerial view, they look like paintings. We are astonished, and we admire them.</p><p>But none of them are natural. Every color, every circle, every line was made by people, and made for us: for the salt on our table, the water in our taps, the cement in our cities, the electricity that keeps our screens awake. These landscapes are scars on the earth. The irony is that the further away we stand, the more beautiful the scars become.</p><p>This is not a request to stop looking at these landscapes. It asks you to look again. Perhaps the next time we see one of these places, from a plane window or on a screen, we will see not only its beauty, but also ourselves in it.</p></div>
+  </div>
+</section>
+
+<section id="symposium" class="sym spin">
+  <div class="bleed">
+    <img class="ph" src="sym.jpg" alt="The Mississippi River delta from Landsat 7, its sediment spreading into the Gulf.">
+    <div class="over gut">
+      <div class="ruler" aria-label="Programme, 6:00 to 8:00pm"><div class="ticks" aria-hidden="true"><i style="top:0.000%" class="h"></i><i style="top:0.833%" class=""></i><i style="top:1.667%" class=""></i><i style="top:2.500%" class=""></i><i style="top:3.333%" class=""></i><i style="top:4.167%" class="f"></i><i style="top:5.000%" class=""></i><i style="top:5.833%" class=""></i><i style="top:6.667%" class=""></i><i style="top:7.500%" class=""></i><i style="top:8.333%" class="f"></i><i style="top:9.167%" class=""></i><i style="top:10.000%" class=""></i><i style="top:10.833%" class=""></i><i style="top:11.667%" class=""></i><i style="top:12.500%" class="q"></i><i style="top:13.333%" class=""></i><i style="top:14.167%" class=""></i><i style="top:15.000%" class=""></i><i style="top:15.833%" class=""></i><i style="top:16.667%" class="f"></i><i style="top:17.500%" class=""></i><i style="top:18.333%" class=""></i><i style="top:19.167%" class=""></i><i style="top:20.000%" class=""></i><i style="top:20.833%" class="f"></i><i style="top:21.667%" class=""></i><i style="top:22.500%" class=""></i><i style="top:23.333%" class=""></i><i style="top:24.167%" class=""></i><i style="top:25.000%" class="q"></i><i style="top:25.833%" class=""></i><i style="top:26.667%" class=""></i><i style="top:27.500%" class=""></i><i style="top:28.333%" class=""></i><i style="top:29.167%" class="f"></i><i style="top:30.000%" class=""></i><i style="top:30.833%" class=""></i><i style="top:31.667%" class=""></i><i style="top:32.500%" class=""></i><i style="top:33.333%" class="f"></i><i style="top:34.167%" class=""></i><i style="top:35.000%" class=""></i><i style="top:35.833%" class=""></i><i style="top:36.667%" class=""></i><i style="top:37.500%" class="q"></i><i style="top:38.333%" class=""></i><i style="top:39.167%" class=""></i><i style="top:40.000%" class=""></i><i style="top:40.833%" class=""></i><i style="top:41.667%" class="f"></i><i style="top:42.500%" class=""></i><i style="top:43.333%" class=""></i><i style="top:44.167%" class=""></i><i style="top:45.000%" class=""></i><i style="top:45.833%" class="f"></i><i style="top:46.667%" class=""></i><i style="top:47.500%" class=""></i><i style="top:48.333%" class=""></i><i style="top:49.167%" class=""></i><i style="top:50.000%" class="h"></i><i style="top:50.833%" class=""></i><i style="top:51.667%" class=""></i><i style="top:52.500%" class=""></i><i style="top:53.333%" class=""></i><i style="top:54.167%" class="f"></i><i style="top:55.000%" class=""></i><i style="top:55.833%" class=""></i><i style="top:56.667%" class=""></i><i style="top:57.500%" class=""></i><i style="top:58.333%" class="f"></i><i style="top:59.167%" class=""></i><i style="top:60.000%" class=""></i><i style="top:60.833%" class=""></i><i style="top:61.667%" class=""></i><i style="top:62.500%" class="q"></i><i style="top:63.333%" class=""></i><i style="top:64.167%" class=""></i><i style="top:65.000%" class=""></i><i style="top:65.833%" class=""></i><i style="top:66.667%" class="f"></i><i style="top:67.500%" class=""></i><i style="top:68.333%" class=""></i><i style="top:69.167%" class=""></i><i style="top:70.000%" class=""></i><i style="top:70.833%" class="f"></i><i style="top:71.667%" class=""></i><i style="top:72.500%" class=""></i><i style="top:73.333%" class=""></i><i style="top:74.167%" class=""></i><i style="top:75.000%" class="q"></i><i style="top:75.833%" class=""></i><i style="top:76.667%" class=""></i><i style="top:77.500%" class=""></i><i style="top:78.333%" class=""></i><i style="top:79.167%" class="f"></i><i style="top:80.000%" class=""></i><i style="top:80.833%" class=""></i><i style="top:81.667%" class=""></i><i style="top:82.500%" class=""></i><i style="top:83.333%" class="f"></i><i style="top:84.167%" class=""></i><i style="top:85.000%" class=""></i><i style="top:85.833%" class=""></i><i style="top:86.667%" class=""></i><i style="top:87.500%" class="q"></i><i style="top:88.333%" class=""></i><i style="top:89.167%" class=""></i><i style="top:90.000%" class=""></i><i style="top:90.833%" class=""></i><i style="top:91.667%" class="f"></i><i style="top:92.500%" class=""></i><i style="top:93.333%" class=""></i><i style="top:94.167%" class=""></i><i style="top:95.000%" class=""></i><i style="top:95.833%" class="f"></i><i style="top:96.667%" class=""></i><i style="top:97.500%" class=""></i><i style="top:98.333%" class=""></i><i style="top:99.167%" class=""></i><i style="top:100.000%" class="h"></i></div><ol><li style="top:0.000%"><time>6:00</time><span>Doors open</span></li><li style="top:12.500%"><time>6:15</time><span>Introduction</span></li><li style="top:20.833%"><time>6:25</time><span>Geoff Manaugh ÷ writer</span></li><li style="top:37.500%"><time>6:45</time><span>David Maisel ÷ photographer</span></li><li style="top:54.167%"><time>7:05</time><span>Shaolei Ren ÷ scientist</span></li><li style="top:70.833%"><time>7:25</time><span>Conversation</span></li><li style="top:87.500%"><time>7:45</time><span>Signing &amp; reception</span></li><li style="top:100.000%"><time>8:00</time><span>Close</span></li></ol></div>
+      <div class="right">
+        <h2 class="d">dec 11</h2>
+        <span class="lab">Dec.11.2027 ÷ 6:00–8:00pm ÷ Field Book ÷ 12 Weir St, Silver Lake, CA</span>
+        <form id="rsvp" novalidate><label for="em" class="lab" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="email" autocomplete="email"><button class="go" type="submit">rsvp, free</button></form>
+        <p id="ok" aria-live="polite"></p>
+      </div>
+    </div></div>
+</section>
+
+<section id="objects">
+  <div class="text gut">
+    <div class="cols">
+      <h2 class="d">objects</h2>
+      <div class="prose"><p>The book begins with something small, a grain of salt, and rises to the view from above. Then it moves through three parts: what was built, and for whom; what was left behind, and who lost something; and what we still use, the resources that seem far away but are always close at hand.</p><p class="sig">Available at Field Book on December 11, and online after.</p></div>
+    </div>
+    <div class="grid" id="objs"></div>
+    <p id="objNote" aria-live="polite">Prices are provisional. The cart is a prototype: no payment is taken. Pick up at Field Book on Dec.11.2027, or shipped after.</p>
+  </div>
+</section>
+
+<section id="guide" aria-label="Field guide">
+  <canvas id="fgc" aria-label="Every photograph in the book, arranged as a cloud. Click one to bring it forward."></canvas>
+  <div class="fghead gut"><h2 class="d">field guide</h2>
+    <div class="tog" role="group" aria-label="Arrange"><button id="bLook" type="button" aria-pressed="true">by look</button><button id="bCause" type="button" aria-pressed="false">by cause</button></div></div>
+  <p id="fgNote" class="gut">Every photograph in the book. By look, a machine places them by colour and texture alone. By cause, they regroup by what made each place.</p>
+  <div id="fgInfo" hidden></div>
+  <script type="application/json" id="fgData">[{"ar":1.778,"i":0,"x":0.4278,"y":0.4125,"nb":[159,174,256,279],"a":[0,0,128,72]},{"ar":1.778,"i":1,"x":0.0477,"y":0.5393,"nb":[5,223,4,239],"a":[128,0,128,72]},{"place":"Colorado River, Utah","lat":37.1,"lon":-113.3,"cause":"redirect","ar":1.583,"i":2,"x":0.3887,"y":0.6252,"nb":[115,141,286,243],"a":[256,0,128,81]},{"ar":0.8,"i":3,"x":0.0,"y":0.4887,"nb":[177,4,5,239],"a":[384,0,102,128]},{"ar":1.778,"i":4,"x":0.0393,"y":0.5956,"nb":[5,1,239,212],"a":[512,0,128,72]},{"ar":1.5,"i":5,"x":0.0091,"y":0.5024,"nb":[4,1,239,212],"a":[640,0,128,86]},{"place":"Colorado River, Utah","lat":37.1,"lon":-113.3,"cause":"redirect","ar":1.25,"i":6,"x":0.2577,"y":0.8546,"nb":[105,222,74,214],"a":[768,0,128,102]},{"place":"Colorado River, Utah","lat":37.1,"lon":-113.3,"cause":"redirect","ar":1.25,"i":7,"x":0.1005,"y":0.6292,"nb":[212,52,239,223],"a":[896,0,128,102]},{"place":"Colorado River, Utah","lat":37.1,"lon":-113.3,"cause":"redirect","ar":1.471,"i":8,"x":0.0871,"y":0.8465,"nb":[223,6,1,105],"a":[1024,0,128,87]},{"place":"Bedwell Bayfront Park, California","lat":37.49,"lon":-122.17,"cause":"construct","ar":1.5,"i":9,"x":0.2277,"y":0.476,"nb":[79,230,195,240],"a":[1152,0,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":10,"x":0.1623,"y":0.9228,"nb":[69,7,60,156],"a":[1280,0,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":11,"x":0.5207,"y":0.5953,"nb":[70,121,170,248],"a":[1408,0,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":12,"x":0.5433,"y":0.9397,"nb":[67,150,349,121],"a":[1536,0,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":13,"x":0.4756,"y":0.7096,"nb":[68,346,151,252],"a":[1664,0,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":14,"x":0.5645,"y":0.2081,"nb":[71,256,206,146],"a":[1792,0,128,128]},{"ar":1.573,"i":15,"x":0.4405,"y":1.0,"nb":[31,30,292,37],"a":[1920,0,128,81]},{"ar":1.646,"i":16,"x":0.4927,"y":0.8539,"nb":[30,37,121,36],"a":[2048,0,128,78]},{"ar":1.6,"i":17,"x":0.6966,"y":0.5401,"nb":[304,118,40,50],"a":[2176,0,128,80]},{"ar":1.333,"i":18,"x":0.1176,"y":0.7268,"nb":[93,207,199,336],"a":[2304,0,128,96]},{"ar":1.335,"i":19,"x":0.3613,"y":0.2189,"nb":[287,255,245,264],"a":[2432,0,128,96]},{"cause":"obsolesce","ar":1.778,"i":20,"x":0.7196,"y":0.8526,"nb":[359,150,22,33],"a":[0,128,128,72]},{"cause":"obsolesce","ar":1.78,"i":21,"x":0.6746,"y":0.9742,"nb":[292,355,350,150],"a":[128,128,128,72]},{"cause":"obsolesce","ar":1.778,"i":22,"x":0.7617,"y":0.7817,"nb":[356,188,176,90],"a":[256,128,128,72]},{"ar":1.508,"i":23,"x":0.7872,"y":0.1527,"nb":[369,27,25,137],"a":[384,128,128,85]},{"ar":1.508,"i":24,"x":0.658,"y":0.3179,"nb":[368,29,25,27],"a":[512,128,128,85]},{"ar":1.508,"i":25,"x":0.6966,"y":0.2278,"nb":[27,368,364,369],"a":[640,128,128,85]},{"ar":1.508,"i":26,"x":0.6003,"y":0.3761,"nb":[234,337,364,369],"a":[768,128,128,85]},{"ar":1.508,"i":27,"x":0.7011,"y":0.2023,"nb":[25,368,137,369],"a":[896,128,128,85]},{"ar":1.508,"i":28,"x":0.6081,"y":0.374,"nb":[29,368,200,267],"a":[1024,128,128,85]},{"ar":1.508,"i":29,"x":0.6029,"y":0.3888,"nb":[28,202,368,349],"a":[1152,128,128,85]},{"ar":1.635,"i":30,"x":0.4431,"y":0.8905,"nb":[16,37,15,31],"a":[1280,128,128,79]},{"ar":1.639,"i":31,"x":0.404,"y":0.9859,"nb":[15,30,292,150],"a":[1408,128,128,78]},{"ar":0.763,"i":32,"x":0.5581,"y":0.645,"nb":[91,34,90,87],"a":[1536,128,98,128]},{"ar":0.772,"i":33,"x":0.6301,"y":0.6454,"nb":[188,150,176,34],"a":[1664,128,99,128]},{"ar":0.772,"i":34,"x":0.5219,"y":0.6207,"nb":[91,87,32,43],"a":[1792,128,99,128]},{"ar":0.772,"i":35,"x":0.6018,"y":0.5737,"nb":[43,91,87,32],"a":[1920,128,99,128]},{"ar":0.772,"i":36,"x":0.5076,"y":0.776,"nb":[37,16,35,30],"a":[2048,128,99,128]},{"ar":0.772,"i":37,"x":0.4778,"y":0.7855,"nb":[16,30,36,121],"a":[2176,128,99,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.333,"i":38,"x":0.48,"y":0.4551,"nb":[234,65,173,175],"a":[2304,128,128,96]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.415,"i":39,"x":0.7607,"y":0.1795,"nb":[24,25,368,58],"a":[2432,128,128,90]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":40,"x":0.8816,"y":0.6145,"nb":[50,307,299,118],"a":[0,256,128,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":1.533,"i":41,"x":0.5998,"y":0.4973,"nb":[114,73,151,349],"a":[128,256,128,84]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.8,"i":42,"x":0.4138,"y":0.7488,"nb":[84,139,178,45],"a":[256,256,102,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":43,"x":0.5716,"y":0.5702,"nb":[88,35,91,34],"a":[384,256,87,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":44,"x":0.3104,"y":0.4275,"nb":[107,160,336,173],"a":[512,256,128,128]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.504,"i":45,"x":0.4211,"y":0.7064,"nb":[178,156,346,170],"a":[640,256,128,85]},{"place":"Altamont Pass, California","lat":37.73,"lon":-121.65,"cause":"abandon","ar":1.5,"i":46,"x":0.4877,"y":0.6553,"nb":[252,170,288,347],"a":[768,256,128,86]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.551,"i":47,"x":0.6554,"y":0.4723,"nb":[183,113,260,158],"a":[896,256,128,83]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.182,"i":48,"x":0.4557,"y":0.6277,"nb":[134,288,73,155],"a":[1024,256,128,108]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.502,"i":49,"x":0.5439,"y":0.0244,"nb":[206,247,102,64],"a":[1152,256,128,85]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":50,"x":0.723,"y":0.5481,"nb":[40,118,307,299],"a":[1280,256,128,128]},{"place":"Ecuador","lat":-1.0,"lon":-79.5,"cause":"abandon","ar":1.0,"i":51,"x":0.3875,"y":0.1543,"nb":[209,75,62,127],"a":[1408,256,128,128]},{"place":"Ecuador","lat":-1.0,"lon":-79.5,"cause":"abandon","ar":1.501,"i":52,"x":0.1085,"y":0.5164,"nb":[240,224,230,340],"a":[1536,256,128,86]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.333,"i":53,"x":0.7089,"y":0.1499,"nb":[55,23,58,275],"a":[1664,256,128,96]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.333,"i":54,"x":0.6774,"y":0.213,"nb":[137,27,23,369],"a":[1792,256,128,96]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.159,"i":55,"x":0.6939,"y":0.11,"nb":[137,66,249,146],"a":[1920,256,128,111]},{"place":"Foster City, California","lat":37.56,"lon":-122.27,"cause":"construct","ar":0.901,"i":56,"x":0.495,"y":0.453,"nb":[216,272,343,162],"a":[2048,256,115,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.778,"i":57,"x":0.5158,"y":0.5665,"nb":[148,286,170,291],"a":[2176,256,128,72]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.5,"i":58,"x":0.6068,"y":0.2644,"nb":[182,202,368,273],"a":[2304,256,128,86]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.262,"i":59,"x":0.7235,"y":0.4731,"nb":[147,167,119,117],"a":[2432,256,128,101]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.333,"i":60,"x":0.208,"y":0.6791,"nb":[93,195,138,207],"a":[0,384,128,96]},{"place":"Lake Mead, Nevada","lat":36.14,"lon":-114.43,"cause":"redirect","ar":1.333,"i":61,"x":0.3086,"y":0.1311,"nb":[92,95,80,205],"a":[128,384,128,96]},{"place":"Lake Mead, Nevada","lat":36.14,"lon":-114.43,"cause":"redirect","ar":1.502,"i":62,"x":0.5259,"y":0.2001,"nb":[127,264,78,245],"a":[256,384,128,85]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.52,"i":63,"x":0.3752,"y":0.2787,"nb":[128,231,199,78],"a":[384,384,128,84]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":1.5,"i":64,"x":0.5307,"y":0.1759,"nb":[143,146,278,129],"a":[512,384,128,86]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":1.489,"i":65,"x":0.5663,"y":0.4748,"nb":[289,175,290,181],"a":[640,384,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.778,"i":66,"x":0.5213,"y":0.1631,"nb":[146,362,75,139],"a":[768,384,128,72]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":67,"x":0.5698,"y":0.8374,"nb":[12,150,349,22],"a":[896,384,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":68,"x":0.4537,"y":0.8081,"nb":[13,346,252,151],"a":[1024,384,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":69,"x":0.1689,"y":0.8707,"nb":[10,7,60,156],"a":[1152,384,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":70,"x":0.4818,"y":0.6597,"nb":[11,121,170,248],"a":[1280,384,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":71,"x":0.7198,"y":0.0696,"nb":[14,256,206,146],"a":[1408,384,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.004,"i":72,"x":0.3007,"y":0.6814,"nb":[213,215,222,130],"a":[1536,384,128,127]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":0.778,"i":73,"x":0.5258,"y":0.5186,"nb":[41,291,48,288],"a":[1664,384,99,128]},{"place":"Bedwell Bayfront Park, California","lat":37.49,"lon":-122.17,"cause":"construct","ar":0.667,"i":74,"x":0.2489,"y":0.7934,"nb":[189,213,72,354],"a":[1792,384,86,128]},{"ar":1.496,"i":75,"x":0.4391,"y":0.1385,"nb":[362,205,80,99],"a":[1920,384,128,86]},{"ar":0.757,"i":76,"x":0.6275,"y":0.4928,"nb":[125,117,167,259],"a":[2048,384,97,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.5,"i":77,"x":0.5738,"y":0.3556,"nb":[272,63,19,287],"a":[2176,384,128,86]},{"ar":1.501,"i":78,"x":0.5225,"y":0.215,"nb":[245,255,63,127],"a":[2304,384,128,86]},{"place":"Bedwell Bayfront Park, California","lat":37.49,"lon":-122.17,"cause":"construct","ar":1.498,"i":79,"x":0.1125,"y":0.4507,"nb":[9,230,195,240],"a":[2432,384,128,86]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":1.502,"i":80,"x":0.2504,"y":0.1649,"nb":[124,123,99,210],"a":[0,512,128,85]},{"place":"California Aqueduct, California","lat":35.0,"lon":-118.9,"cause":"redirect","ar":1.5,"i":81,"x":0.2188,"y":0.8717,"nb":[156,196,335,208],"a":[128,512,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.502,"i":82,"x":0.366,"y":0.7537,"nb":[134,84,182,58],"a":[256,512,128,85]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.5,"i":83,"x":0.4457,"y":0.682,"nb":[346,115,170,185],"a":[384,512,128,86]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.8,"i":84,"x":0.3618,"y":0.8148,"nb":[346,189,115,80],"a":[512,512,102,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":85,"x":0.6605,"y":0.5741,"nb":[89,43,88,35],"a":[640,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":86,"x":0.5811,"y":0.6239,"nb":[87,91,34,32],"a":[768,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":87,"x":0.6094,"y":0.5942,"nb":[86,91,88,34],"a":[896,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":88,"x":0.6056,"y":0.5468,"nb":[43,87,91,34],"a":[1024,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":89,"x":0.6261,"y":0.5951,"nb":[85,43,32,88],"a":[1152,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":90,"x":0.5505,"y":0.6692,"nb":[91,32,86,87],"a":[1280,512,87,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":0.677,"i":91,"x":0.5733,"y":0.6176,"nb":[32,87,90,43],"a":[1408,512,87,128]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":1.619,"i":92,"x":0.3665,"y":0.2028,"nb":[61,204,254,95],"a":[1536,512,128,79]},{"place":"Central Appalachians, West Virginia","lat":37.9,"lon":-81.6,"cause":"excavate","ar":1.333,"i":93,"x":0.1498,"y":0.7335,"nb":[18,340,207,230],"a":[1664,512,128,96]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.504,"i":94,"x":0.3502,"y":0.7657,"nb":[149,216,222,214],"a":[1792,512,128,85]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":0.837,"i":95,"x":0.3224,"y":0.2218,"nb":[123,342,124,269],"a":[1920,512,107,128]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":0.836,"i":96,"x":0.0053,"y":0.3314,"nb":[285,352,280,293],"a":[2048,512,107,128]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":0.927,"i":97,"x":0.6115,"y":0.5071,"nb":[85,89,43,35],"a":[2176,512,119,128]},{"ar":1.5,"i":98,"x":0.2806,"y":0.4999,"nb":[232,221,211,101],"a":[2304,512,128,86]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.5,"i":99,"x":0.2915,"y":0.2766,"nb":[210,232,80,285],"a":[2432,512,128,86]},{"ar":1.333,"i":100,"x":0.4362,"y":0.1399,"nb":[264,205,95,123],"a":[0,640,128,96]},{"ar":1.499,"i":101,"x":0.2679,"y":0.5487,"nb":[98,221,211,138],"a":[128,640,128,86]},{"ar":1.499,"i":102,"x":0.5386,"y":0.0369,"nb":[247,278,49,195],"a":[256,640,128,86]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.437,"i":103,"x":0.1812,"y":0.2326,"nb":[99,273,285,19],"a":[384,640,128,89]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.326,"i":104,"x":0.6845,"y":0.3566,"nb":[167,305,306,260],"a":[512,640,128,97]},{"place":"Finney County, Kansas","lat":37.96,"lon":-100.86,"cause":"redirect","ar":1.5,"i":105,"x":0.1666,"y":0.6517,"nb":[93,271,340,212],"a":[640,640,128,86]},{"place":"The Cascades, Sylmar, California","lat":34.33,"lon":-118.5,"cause":"redirect","ar":1.802,"i":106,"x":0.297,"y":0.6053,"nb":[218,219,162,238],"a":[768,640,128,71]},{"ar":1.5,"i":107,"x":0.2577,"y":0.3803,"nb":[108,171,352,227],"a":[896,640,128,86]},{"place":"Central Appalachians, West Virginia","lat":37.9,"lon":-81.6,"cause":"excavate","ar":1.5,"i":108,"x":0.1507,"y":0.3274,"nb":[107,352,171,199],"a":[1024,640,128,86]},{"place":"Dan River, North Carolina","lat":36.49,"lon":-79.72,"cause":"contain","ar":1.48,"i":109,"x":0.3422,"y":0.3161,"nb":[63,199,153,111],"a":[1152,640,128,87]},{"place":"Dan River, North Carolina","lat":36.49,"lon":-79.72,"cause":"contain","ar":1.5,"i":110,"x":0.3464,"y":0.4835,"nb":[160,56,353,242],"a":[1280,640,128,86]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.327,"i":111,"x":0.3691,"y":0.3183,"nb":[153,257,231,199],"a":[1408,640,128,97]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.527,"i":112,"x":0.7478,"y":0.4078,"nb":[117,183,147,321],"a":[1536,640,128,84]},{"ar":1.778,"i":113,"x":0.7277,"y":0.5254,"nb":[326,306,325,314],"a":[1664,640,128,72]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.562,"i":114,"x":0.5637,"y":0.5308,"nb":[41,151,291,347],"a":[1792,640,128,82]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.508,"i":115,"x":0.4393,"y":0.6683,"nb":[346,94,148,83],"a":[1920,640,128,85]},{"ar":1.642,"i":116,"x":0.4161,"y":0.4179,"nb":[246,232,257,128],"a":[2048,640,128,78]},{"ar":0.997,"i":117,"x":0.6647,"y":0.4306,"nb":[125,168,167,260],"a":[2176,640,127,128]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":0.927,"i":118,"x":0.8764,"y":0.607,"nb":[40,304,50,307],"a":[2304,640,119,128]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":1.251,"i":119,"x":0.6686,"y":0.4238,"nb":[147,117,183,260],"a":[2432,640,128,102]},{"ar":1.17,"i":120,"x":0.4177,"y":0.0195,"nb":[247,102,49,5],"a":[0,768,128,109]},{"place":"Bingham Canyon, Utah","lat":40.52,"lon":-112.15,"cause":"excavate","ar":2.469,"i":121,"x":0.5325,"y":0.7863,"nb":[16,37,30,34],"a":[128,768,128,52]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":1.494,"i":122,"x":0.6055,"y":0.0511,"nb":[203,129,206,46],"a":[256,768,128,86]},{"cause":"excavate","ar":1.778,"i":123,"x":0.3145,"y":0.2661,"nb":[95,124,280,342],"a":[384,768,128,72]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.5,"i":124,"x":0.1802,"y":0.2729,"nb":[123,80,210,95],"a":[512,768,128,86]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":1.5,"i":125,"x":0.6348,"y":0.4803,"nb":[117,76,167,259],"a":[640,768,128,86]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":1.5,"i":126,"x":0.5475,"y":0.4207,"nb":[144,360,155,181],"a":[768,768,128,86]},{"ar":1.78,"i":127,"x":0.5567,"y":0.2215,"nb":[204,78,255,264],"a":[896,768,128,72]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.373,"i":128,"x":0.3084,"y":0.3205,"nb":[199,257,227,280],"a":[1024,768,128,93]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":0.8,"i":129,"x":0.6721,"y":0.036,"nb":[143,146,64,142],"a":[1152,768,102,128]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.778,"i":130,"x":0.3594,"y":0.606,"nb":[215,72,216,138],"a":[1280,768,128,72]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.778,"i":131,"x":0.5306,"y":0.5008,"nb":[290,217,360,181],"a":[1408,768,128,72]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.282,"i":132,"x":0.6388,"y":0.184,"nb":[145,54,275,65],"a":[1536,768,128,100]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.333,"i":133,"x":0.2138,"y":0.4602,"nb":[210,293,211,227],"a":[1664,768,128,96]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.43,"i":134,"x":0.396,"y":0.6535,"nb":[48,186,214,215],"a":[1792,768,128,90]},{"ar":1.5,"i":135,"x":0.6356,"y":0.397,"nb":[265,296,295,266],"a":[1920,768,128,86]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":1.655,"i":136,"x":0.6267,"y":0.4524,"nb":[298,135,265,295],"a":[2048,768,128,77]},{"ar":1.476,"i":137,"x":0.6825,"y":0.1141,"nb":[249,204,27,127],"a":[2176,768,128,87]},{"place":"Loudoun County, Virginia","lat":39.0,"lon":-77.5,"cause":"obsolesce","ar":1.5,"i":138,"x":0.1837,"y":0.8181,"nb":[238,354,207,93],"a":[2304,768,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.0,"i":139,"x":0.666,"y":0.1123,"nb":[66,55,249,115],"a":[2432,768,128,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.791,"i":140,"x":0.7775,"y":0.2135,"nb":[161,364,363,23],"a":[0,896,128,72]},{"place":"Foster City, California","lat":37.56,"lon":-122.27,"cause":"construct","ar":1.5,"i":141,"x":0.3665,"y":0.6648,"nb":[94,347,241,215],"a":[128,896,128,86]},{"cause":"excavate","ar":1.5,"i":142,"x":0.7321,"y":0.0484,"nb":[76,125,283,348],"a":[256,896,128,86]},{"cause":"excavate","ar":1.5,"i":143,"x":0.6242,"y":0.0991,"nb":[64,146,129,278],"a":[384,896,128,86]},{"cause":"excavate","ar":1.5,"i":144,"x":0.431,"y":0.4171,"nb":[232,246,116,160],"a":[512,896,128,86]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":1.543,"i":145,"x":0.3171,"y":0.0,"nb":[205,100,123,264],"a":[640,896,128,83]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":1.5,"i":146,"x":0.5537,"y":0.1663,"nb":[75,143,64,66],"a":[768,896,128,86]},{"place":"Edmonston Pumping Plant, California","lat":34.94,"lon":-118.82,"cause":"redirect","ar":1.0,"i":147,"x":0.71,"y":0.4476,"nb":[119,117,167,183],"a":[896,896,128,128]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.558,"i":148,"x":0.535,"y":0.5515,"nb":[170,216,149,291],"a":[1024,896,128,82]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.332,"i":149,"x":0.4255,"y":0.6428,"nb":[288,94,216,215],"a":[1152,896,128,96]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":1.628,"i":150,"x":0.6296,"y":0.7821,"nb":[292,350,121,359],"a":[1280,896,128,79]},{"place":"Everglades, Florida","lat":25.5,"lon":-80.9,"cause":"redirect","ar":1.499,"i":151,"x":0.4368,"y":0.8147,"nb":[262,335,189,156],"a":[1408,896,128,86]},{"cause":"obsolesce","ar":1.287,"i":152,"x":0.5383,"y":0.4063,"nb":[261,144,347,141],"a":[1536,896,128,99]},{"cause":"obsolesce","ar":1.529,"i":153,"x":0.4565,"y":0.4002,"nb":[111,253,231,257],"a":[1664,896,128,84]},{"place":"California Aqueduct, California","lat":35.0,"lon":-118.9,"cause":"redirect","ar":0.857,"i":154,"x":0.5982,"y":0.6786,"nb":[281,188,187,176],"a":[1792,896,109,128]},{"place":"Pulgas Water Temple, California","lat":37.48,"lon":-122.32,"cause":"redirect","ar":0.75,"i":155,"x":0.5311,"y":0.4968,"nb":[181,217,131,215],"a":[1920,896,96,128]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":1.333,"i":156,"x":0.1977,"y":0.8606,"nb":[335,225,208,74],"a":[2048,896,128,96]},{"place":"Mississippi River delta, Louisiana","lat":29.15,"lon":-89.25,"cause":"redirect","ar":1.5,"i":157,"x":0.166,"y":0.5373,"nb":[38,5,173,1],"a":[2176,896,128,86]},{"place":"Old River Control Structure, Louisiana","lat":31.07,"lon":-91.6,"cause":"redirect","ar":1.413,"i":158,"x":0.8051,"y":0.5561,"nb":[113,47,183,40],"a":[2304,896,128,91]},{"place":"Sacramento–San Joaquin Delta, California","lat":38.05,"lon":-121.6,"cause":"redirect","ar":1.133,"i":159,"x":0.7247,"y":0.1674,"nb":[23,27,25,369],"a":[2432,896,128,113]},{"place":"Foster City, California","lat":37.56,"lon":-122.27,"cause":"construct","ar":1.613,"i":160,"x":0.3345,"y":0.4829,"nb":[162,336,254,242],"a":[0,1024,128,79]},{"place":"Foster City, California","lat":37.56,"lon":-122.27,"cause":"construct","ar":1.502,"i":161,"x":0.7653,"y":0.1146,"nb":[363,364,369,25],"a":[128,1024,128,85]},{"place":"Foster City, California","lat":37.56,"lon":-122.27,"cause":"construct","ar":1.781,"i":162,"x":0.3744,"y":0.5445,"nb":[160,336,354,215],"a":[256,1024,128,72]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":0.765,"i":163,"x":0.0881,"y":0.7323,"nb":[212,239,196,340],"a":[384,1024,98,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":0.796,"i":164,"x":0.2873,"y":0.3891,"nb":[227,199,257,128],"a":[512,1024,102,128]},{"ar":1.5,"i":165,"x":0.3166,"y":0.5775,"nb":[225,181,335,226],"a":[640,1024,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.527,"i":166,"x":0.6917,"y":0.4554,"nb":[104,168,167,309],"a":[768,1024,128,84]},{"place":"Hetch Hetchy, California","lat":37.95,"lon":-119.79,"cause":"redirect","ar":1.404,"i":167,"x":0.6834,"y":0.3782,"nb":[104,260,305,308],"a":[896,1024,128,91]},{"place":"Pulgas Water Temple, California","lat":37.48,"lon":-122.32,"cause":"redirect","ar":1.556,"i":168,"x":0.6864,"y":0.349,"nb":[167,117,104,183],"a":[1024,1024,128,82]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":0.723,"i":169,"x":0.4457,"y":0.1451,"nb":[19,99,245,123],"a":[1152,1024,93,128]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.54,"i":170,"x":0.5414,"y":0.5895,"nb":[148,291,149,288],"a":[1280,1024,128,83]},{"place":"Hetch Hetchy, California","lat":37.95,"lon":-119.79,"cause":"redirect","ar":1.5,"i":171,"x":0.2875,"y":0.4651,"nb":[107,108,237,227],"a":[1408,1024,128,86]},{"place":"Elwha River, Washington","lat":48.05,"lon":-123.58,"cause":"drain","ar":0.826,"i":172,"x":0.6903,"y":0.5858,"nb":[251,304,17,303],"a":[1536,1024,106,128]},{"place":"Elwha River, Washington","lat":48.05,"lon":-123.58,"cause":"drain","ar":0.5,"i":173,"x":0.3736,"y":0.5024,"nb":[162,44,160,336],"a":[1664,1024,64,128]},{"ar":1.5,"i":174,"x":0.311,"y":0.3811,"nb":[44,0,279,159],"a":[1792,1024,128,86]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":1.439,"i":175,"x":0.5051,"y":0.4714,"nb":[181,290,173,160],"a":[1920,1024,128,89]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":0.681,"i":176,"x":0.642,"y":0.6095,"nb":[188,154,187,85],"a":[2048,1024,87,128]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":1.5,"i":177,"x":0.2181,"y":0.3262,"nb":[352,124,80,133],"a":[2176,1024,128,86]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":1.333,"i":178,"x":0.4269,"y":0.6993,"nb":[45,346,170,288],"a":[2304,1024,128,96]},{"place":"Hetch Hetchy, California","lat":37.95,"lon":-119.79,"cause":"redirect","ar":1.781,"i":179,"x":0.44,"y":0.3762,"nb":[343,231,153,162],"a":[2432,1024,128,72]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.333,"i":180,"x":0.4027,"y":0.664,"nb":[250,134,182,126],"a":[0,1152,128,96]},{"place":"Hetch Hetchy, California","lat":37.95,"lon":-119.79,"cause":"redirect","ar":1.333,"i":181,"x":0.5416,"y":0.491,"nb":[290,360,217,131],"a":[128,1152,128,96]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":0.667,"i":182,"x":0.6549,"y":0.1873,"nb":[58,275,25,368],"a":[256,1152,86,128]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.519,"i":183,"x":0.7804,"y":0.545,"nb":[260,113,321,306],"a":[384,1152,128,84]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":1.926,"i":184,"x":0.7054,"y":0.4128,"nb":[259,158,260,308],"a":[512,1152,128,66]},{"ar":1.78,"i":185,"x":0.3394,"y":0.6865,"nb":[354,213,216,246],"a":[640,1152,128,72]},{"place":"California Aqueduct, California","lat":35.0,"lon":-118.9,"cause":"redirect","ar":1.501,"i":186,"x":0.3722,"y":0.5963,"nb":[215,217,72,354],"a":[768,1152,128,86]},{"ar":0.639,"i":187,"x":0.5597,"y":0.7614,"nb":[154,176,86,281],"a":[896,1152,82,128]},{"place":"California Aqueduct, California","lat":35.0,"lon":-118.9,"cause":"redirect","ar":0.858,"i":188,"x":0.625,"y":0.6453,"nb":[176,86,32,154],"a":[1024,1152,110,128]},{"place":"Old River Control Structure, Louisiana","lat":31.07,"lon":-91.6,"cause":"redirect","ar":1.333,"i":189,"x":0.3411,"y":0.8485,"nb":[74,346,213,222],"a":[1152,1152,128,96]},{"place":"Mississippi River delta, Louisiana","lat":29.15,"lon":-89.25,"cause":"redirect","ar":1.455,"i":190,"x":0.7326,"y":0.9472,"nb":[329,318,317,327],"a":[1280,1152,128,88]},{"ar":2.151,"i":191,"x":0.859,"y":0.8427,"nb":[192,194,193,190],"a":[1408,1152,128,59]},{"ar":2.151,"i":192,"x":0.721,"y":0.689,"nb":[194,191,193,190],"a":[1536,1152,128,59]},{"ar":2.151,"i":193,"x":0.8047,"y":0.7802,"nb":[192,191,194,190],"a":[1664,1152,128,59]},{"ar":2.151,"i":194,"x":0.7065,"y":0.6354,"nb":[192,191,193,190],"a":[1792,1152,128,59]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":195,"x":0.2509,"y":0.545,"nb":[230,207,211,210],"a":[1920,1152,128,96]},{"place":"Everglades, Florida","lat":25.5,"lon":-80.9,"cause":"redirect","ar":1.778,"i":196,"x":0.1374,"y":0.6602,"nb":[239,212,81,4],"a":[2048,1152,128,72]},{"ar":1.0,"i":197,"x":0.3916,"y":0.3514,"nb":[236,153,237,231],"a":[2176,1152,128,128]},{"ar":1.0,"i":198,"x":0.577,"y":0.3634,"nb":[201,263,290,78],"a":[2304,1152,128,128]},{"place":"J.C. Boyle Dam, Klamath River, Oregon","lat":42.09,"lon":-122.07,"cause":"drain","ar":1.778,"i":199,"x":0.2922,"y":0.3198,"nb":[257,280,128,227],"a":[2432,1152,128,72]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.583,"i":200,"x":0.6816,"y":0.5512,"nb":[301,351,309,118],"a":[0,1280,128,81]},{"ar":0.793,"i":201,"x":0.5836,"y":0.3361,"nb":[204,290,111,272],"a":[128,1280,102,128]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.0,"i":202,"x":0.6282,"y":0.2869,"nb":[368,249,204,127],"a":[256,1280,128,128]},{"ar":1.0,"i":203,"x":0.7318,"y":0.0508,"nb":[122,206,46,129],"a":[384,1280,128,128]},{"ar":1.0,"i":204,"x":0.578,"y":0.3157,"nb":[127,255,78,272],"a":[512,1280,128,128]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.5,"i":205,"x":0.3373,"y":0.1089,"nb":[123,95,273,80],"a":[640,1280,128,86]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.0,"i":206,"x":0.621,"y":0.1373,"nb":[279,49,142,100],"a":[768,1280,128,128]},{"place":"Everglades, Florida","lat":25.5,"lon":-80.9,"cause":"redirect","ar":1.695,"i":207,"x":0.2465,"y":0.6795,"nb":[219,354,218,220],"a":[896,1280,128,76]},{"place":"Everglades, Florida","lat":25.5,"lon":-80.9,"cause":"redirect","ar":1.778,"i":208,"x":0.3348,"y":0.8045,"nb":[149,170,288,216],"a":[1024,1280,128,72]},{"place":"Everglades, Florida","lat":25.5,"lon":-80.9,"cause":"redirect","ar":0.667,"i":209,"x":0.2651,"y":0.1209,"nb":[123,243,205,80],"a":[1152,1280,86,128]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.43,"i":210,"x":0.2476,"y":0.4127,"nb":[293,227,211,133],"a":[1280,1280,128,90]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.653,"i":211,"x":0.2799,"y":0.4973,"nb":[210,221,293,227],"a":[1408,1280,128,77]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.775,"i":212,"x":0.1623,"y":0.5932,"nb":[239,52,105,223],"a":[1536,1280,128,72]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":213,"x":0.2966,"y":0.6953,"nb":[354,211,72,221],"a":[1664,1280,128,96]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.775,"i":214,"x":0.3793,"y":0.6853,"nb":[94,130,222,72],"a":[1792,1280,128,72]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":215,"x":0.3763,"y":0.5842,"nb":[216,217,246,354],"a":[1920,1280,128,96]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":216,"x":0.3629,"y":0.5781,"nb":[215,246,217,354],"a":[2048,1280,128,96]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":217,"x":0.4059,"y":0.5562,"nb":[215,216,246,162],"a":[2176,1280,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":218,"x":0.2964,"y":0.5829,"nb":[219,220,207,162],"a":[2304,1280,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":219,"x":0.2097,"y":0.6002,"nb":[220,207,218,106],"a":[2432,1280,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":220,"x":0.2937,"y":0.561,"nb":[219,218,207,237],"a":[0,1408,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":221,"x":0.2599,"y":0.5112,"nb":[211,98,354,227],"a":[128,1408,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.775,"i":222,"x":0.3544,"y":0.6851,"nb":[213,72,94,149],"a":[256,1408,128,72]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":223,"x":0.1066,"y":0.6213,"nb":[212,239,1,7],"a":[384,1408,128,96]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.508,"i":224,"x":0.1903,"y":0.5092,"nb":[293,211,230,210],"a":[512,1408,128,85]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.508,"i":225,"x":0.1682,"y":0.8233,"nb":[226,238,138,335],"a":[640,1408,128,85]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.504,"i":226,"x":0.1692,"y":0.8029,"nb":[225,238,138,354],"a":[768,1408,128,85]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":0.75,"i":227,"x":0.1425,"y":0.3641,"nb":[210,128,211,199],"a":[896,1408,96,128]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":228,"x":0.3325,"y":0.3215,"nb":[342,237,128,210],"a":[1024,1408,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.333,"i":229,"x":0.2775,"y":0.3421,"nb":[227,128,210,199],"a":[1152,1408,128,96]},{"place":"J.C. Boyle Dam, Klamath River, Oregon","lat":42.09,"lon":-122.07,"cause":"drain","ar":1.78,"i":230,"x":0.1268,"y":0.4986,"nb":[133,224,293,211],"a":[1280,1408,128,72]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.521,"i":231,"x":0.4147,"y":0.4061,"nb":[257,111,199,128],"a":[1408,1408,128,84]},{"place":"Iron Gate Dam, Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":232,"x":0.295,"y":0.4364,"nb":[211,128,336,227],"a":[1536,1408,128,96]},{"place":"Central Valley, California","lat":36.6,"lon":-119.6,"cause":"redirect","ar":1.779,"i":233,"x":0.5927,"y":0.3816,"nb":[234,38,23,54],"a":[1664,1408,128,72]},{"place":"Central Valley, California","lat":36.6,"lon":-119.6,"cause":"redirect","ar":1.78,"i":234,"x":0.5947,"y":0.3694,"nb":[38,44,160,171],"a":[1792,1408,128,72]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.5,"i":235,"x":0.5324,"y":0.2445,"nb":[344,236,261,78],"a":[1920,1408,128,86]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.5,"i":236,"x":0.4092,"y":0.3726,"nb":[237,197,160,153],"a":[2048,1408,128,86]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.5,"i":237,"x":0.292,"y":0.3666,"nb":[236,171,336,257],"a":[2176,1408,128,86]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.5,"i":238,"x":0.2639,"y":0.6658,"nb":[354,138,215,226],"a":[2304,1408,128,86]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.496,"i":239,"x":0.125,"y":0.5858,"nb":[212,223,7,52],"a":[2432,1408,128,86]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.778,"i":240,"x":0.106,"y":0.4649,"nb":[293,224,52,230],"a":[0,1536,128,72]},{"ar":1.354,"i":241,"x":0.3785,"y":0.5907,"nb":[286,162,215,130],"a":[128,1536,128,94]},{"ar":1.781,"i":242,"x":0.3192,"y":0.5001,"nb":[246,207,160,336],"a":[256,1536,128,72]},{"place":"Jawbone Canyon, California","lat":35.31,"lon":-118.2,"cause":"redirect","ar":1.5,"i":243,"x":0.4016,"y":0.4413,"nb":[217,246,348,216],"a":[384,1536,128,86]},{"place":"J.C. Boyle Dam, Klamath River, Oregon","lat":42.09,"lon":-122.07,"cause":"drain","ar":0.646,"i":244,"x":0.6654,"y":0.5431,"nb":[89,85,32,176],"a":[512,1536,83,128]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.333,"i":245,"x":0.4392,"y":0.2463,"nb":[78,19,255,287],"a":[640,1536,128,96]},{"place":"Copco Dam, Klamath River, California","lat":41.98,"lon":-122.33,"cause":"drain","ar":1.78,"i":246,"x":0.4753,"y":0.4957,"nb":[231,128,242,232],"a":[768,1536,128,72]},{"place":"Malakoff Diggins, California","lat":39.37,"lon":-120.93,"cause":"excavate","ar":2.381,"i":247,"x":0.5476,"y":0.0834,"nb":[102,278,100,195],"a":[896,1536,128,54]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":1.333,"i":248,"x":0.4695,"y":0.7217,"nb":[262,346,115,83],"a":[1024,1536,128,96]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":1.5,"i":249,"x":0.5717,"y":0.2095,"nb":[204,127,78,245],"a":[1152,1536,128,86]},{"place":"South Bay salt ponds, California","lat":37.49,"lon":-122.04,"cause":"evaporate","ar":1.778,"i":250,"x":0.4315,"y":0.6422,"nb":[48,134,73,288],"a":[1280,1536,128,72]},{"place":"Klamath River, California","lat":41.93,"lon":-122.44,"cause":"drain","ar":1.112,"i":251,"x":0.7338,"y":0.6074,"nb":[17,304,172,307],"a":[1408,1536,128,115]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.402,"i":252,"x":0.447,"y":0.8322,"nb":[151,13,68,46],"a":[1536,1536,128,91]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.5,"i":253,"x":0.4345,"y":0.3634,"nb":[153,111,197,236],"a":[1664,1536,128,86]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.333,"i":254,"x":0.3417,"y":0.3449,"nb":[336,160,124,257],"a":[1792,1536,128,96]},{"place":"Dan River, North Carolina","lat":36.49,"lon":-79.72,"cause":"contain","ar":1.508,"i":255,"x":0.4196,"y":0.2567,"nb":[19,264,287,78],"a":[1920,1536,128,85]},{"place":"Dan River, North Carolina","lat":36.49,"lon":-79.72,"cause":"contain","ar":1.504,"i":256,"x":0.3714,"y":0.4651,"nb":[279,160,144,336],"a":[2048,1536,128,85]},{"place":"Berkeley Pit, Butte, Montana","lat":46.02,"lon":-112.51,"cause":"contain","ar":1.5,"i":257,"x":0.3176,"y":0.2933,"nb":[199,111,128,231],"a":[2176,1536,128,86]},{"ar":1.506,"i":258,"x":0.6874,"y":0.531,"nb":[76,125,117,91],"a":[2304,1536,128,85]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.5,"i":259,"x":0.7401,"y":0.4786,"nb":[330,260,326,331],"a":[2432,1536,128,86]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":0.8,"i":260,"x":0.7455,"y":0.4338,"nb":[308,306,326,315],"a":[0,1664,102,128]},{"place":"Tehachapi, California","lat":35.13,"lon":-118.37,"cause":"construct","ar":1.333,"i":261,"x":0.4575,"y":0.2592,"nb":[78,63,245,128],"a":[128,1664,128,96]},{"place":"Mississippi River delta, Louisiana","lat":29.15,"lon":-89.25,"cause":"redirect","ar":1.25,"i":262,"x":0.4029,"y":0.811,"nb":[248,151,288,156],"a":[256,1664,128,102]},{"place":"Finney County, Kansas","lat":37.96,"lon":-100.86,"cause":"redirect","ar":1.5,"i":263,"x":0.6012,"y":0.4832,"nb":[131,272,347,360],"a":[384,1664,128,86]},{"place":"Finney County, Kansas","lat":37.96,"lon":-100.86,"cause":"redirect","ar":1.333,"i":264,"x":0.408,"y":0.1732,"nb":[287,255,273,19],"a":[512,1664,128,96]},{"ar":1.0,"i":265,"x":0.6186,"y":0.4175,"nb":[135,296,295,266],"a":[640,1664,128,128]},{"ar":1.5,"i":266,"x":0.5998,"y":0.4772,"nb":[297,296,265,135],"a":[768,1664,128,86]},{"ar":1.5,"i":267,"x":0.5975,"y":0.4144,"nb":[28,266,268,296],"a":[896,1664,128,86]},{"ar":1.502,"i":268,"x":0.602,"y":0.4809,"nb":[266,267,28,297],"a":[1024,1664,128,85]},{"place":"Dan River, North Carolina","lat":36.49,"lon":-79.72,"cause":"contain","ar":1.778,"i":269,"x":0.2917,"y":0.2245,"nb":[95,342,124,255],"a":[1152,1664,128,72]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.78,"i":270,"x":0.5033,"y":0.5584,"nb":[241,149,288,291],"a":[1280,1664,128,72]},{"cause":"excavate","ar":1.596,"i":271,"x":0.0884,"y":0.7943,"nb":[18,269,242,105],"a":[1408,1664,128,80]},{"cause":"excavate","ar":1.757,"i":272,"x":0.5574,"y":0.3607,"nb":[255,153,231,63],"a":[1536,1664,128,73]},{"ar":1.377,"i":273,"x":0.368,"y":0.1379,"nb":[264,123,19,255],"a":[1664,1664,128,93]},{"ar":1.347,"i":274,"x":0.355,"y":0.1038,"nb":[100,264,205,273],"a":[1792,1664,128,95]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":1.5,"i":275,"x":0.5704,"y":0.2836,"nb":[256,127,235,344],"a":[1920,1664,128,86]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":0.667,"i":276,"x":0.8725,"y":0.1884,"nb":[47,98,167,104],"a":[2048,1664,86,128]},{"place":"Salvation Mountain, California","lat":33.25,"lon":-115.47,"cause":"abandon","ar":1.5,"i":277,"x":0.5639,"y":0.5036,"nb":[289,65,73,131],"a":[2176,1664,128,86]},{"ar":1.504,"i":278,"x":0.4645,"y":0.0833,"nb":[64,247,102,143],"a":[2304,1664,128,85]},{"ar":1.778,"i":279,"x":0.3027,"y":0.3612,"nb":[336,160,254,232],"a":[2432,1664,128,72]},{"cause":"abandon","ar":1.333,"i":280,"x":0.215,"y":0.2914,"nb":[285,199,352,123],"a":[0,1792,128,96]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":0.874,"i":281,"x":0.5731,"y":0.5825,"nb":[154,188,187,176],"a":[128,1792,112,128]},{"place":"Potash ponds, Moab, Utah","lat":38.48,"lon":-109.67,"cause":"evaporate","ar":1.344,"i":282,"x":0.5123,"y":0.1289,"nb":[102,247,49,182],"a":[256,1792,128,95]},{"place":"Los Angeles Aqueduct, California","lat":36.62,"lon":-118.08,"cause":"redirect","ar":1.275,"i":283,"x":0.1132,"y":0.252,"nb":[285,280,96,128],"a":[384,1792,128,101]},{"place":"Pulgas Water Temple, California","lat":37.48,"lon":-122.32,"cause":"redirect","ar":0.969,"i":284,"x":0.3605,"y":0.5853,"nb":[338,196,82,5],"a":[512,1792,124,128]},{"place":"Pulgas Water Temple, California","lat":37.48,"lon":-122.32,"cause":"redirect","ar":1.528,"i":285,"x":0.2005,"y":0.3199,"nb":[96,280,283,352],"a":[640,1792,128,84]},{"ar":1.498,"i":286,"x":0.4525,"y":0.5631,"nb":[241,162,217,246],"a":[768,1792,128,86]},{"ar":1.333,"i":287,"x":0.4283,"y":0.1794,"nb":[19,264,255,245],"a":[896,1792,128,96]},{"place":"San Luis Reservoir, California","lat":37.06,"lon":-121.08,"cause":"redirect","ar":1.499,"i":288,"x":0.4358,"y":0.6528,"nb":[149,222,291,170],"a":[1024,1792,128,86]},{"place":"Salton Sea, California","lat":33.3,"lon":-115.8,"cause":"abandon","ar":1.515,"i":289,"x":0.5616,"y":0.4834,"nb":[65,175,148,131],"a":[1152,1792,128,84]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.625,"i":290,"x":0.5444,"y":0.4115,"nb":[131,360,272,181],"a":[1280,1792,128,79]},{"place":"Owens Lake, California","lat":36.43,"lon":-117.96,"cause":"redirect","ar":1.506,"i":291,"x":0.5144,"y":0.5725,"nb":[170,347,148,149],"a":[1408,1792,128,85]},{"place":"Ecuador","lat":-1.0,"lon":-79.5,"cause":"abandon","ar":1.683,"i":292,"x":0.5409,"y":0.7837,"nb":[150,31,21,15],"a":[1536,1792,128,76]},{"cause":"abandon","ar":1.775,"i":293,"x":0.1025,"y":0.4184,"nb":[210,211,285,133],"a":[1664,1792,128,72]},{"cause":"abandon","ar":1.932,"i":294,"x":0.4911,"y":0.7526,"nb":[37,176,90,188],"a":[1792,1792,128,66]},{"ar":1.449,"i":295,"x":0.5902,"y":0.4597,"nb":[265,135,296,266],"a":[1920,1792,128,88]},{"cause":"abandon","ar":0.75,"i":296,"x":0.6024,"y":0.4533,"nb":[265,135,266,295],"a":[2048,1792,96,128]},{"ar":1.5,"i":297,"x":0.6022,"y":0.4575,"nb":[266,296,265,135],"a":[2176,1792,128,86]},{"cause":"abandon","ar":0.959,"i":298,"x":0.6208,"y":0.454,"nb":[136,135,265,295],"a":[2304,1792,123,128]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":299,"x":0.8111,"y":0.6327,"nb":[307,304,40,50],"a":[2432,1792,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":300,"x":0.843,"y":0.2108,"nb":[308,306,305,315],"a":[0,1920,128,81]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":301,"x":0.817,"y":0.6545,"nb":[309,304,307,319],"a":[128,1920,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":302,"x":0.923,"y":0.4812,"nb":[310,322,314,320],"a":[256,1920,128,76]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":303,"x":0.8329,"y":0.7167,"nb":[313,312,323,311],"a":[384,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":304,"x":0.6931,"y":0.5353,"nb":[307,299,303,301],"a":[512,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":305,"x":0.875,"y":0.3055,"nb":[300,308,306,315],"a":[640,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":306,"x":0.7485,"y":0.3187,"nb":[300,308,315,314],"a":[768,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":307,"x":0.82,"y":0.6423,"nb":[299,304,40,50],"a":[896,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":308,"x":0.7924,"y":0.3769,"nb":[300,306,305,316],"a":[1024,1920,128,81]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":309,"x":0.9102,"y":0.7524,"nb":[301,319,312,304],"a":[1152,1920,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":310,"x":0.9215,"y":0.5214,"nb":[302,322,314,325],"a":[1280,1920,128,76]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":311,"x":0.8037,"y":0.6621,"nb":[323,312,324,303],"a":[1408,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":312,"x":0.8169,"y":0.7141,"nb":[311,303,313,323],"a":[1536,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":313,"x":0.7474,"y":0.6188,"nb":[303,312,311,323],"a":[1664,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":314,"x":0.8957,"y":0.3273,"nb":[325,326,315,306],"a":[1792,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":315,"x":0.8899,"y":0.3062,"nb":[325,306,314,326],"a":[1920,1920,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":316,"x":0.8975,"y":0.1921,"nb":[308,300,315,306],"a":[2048,1920,128,81]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":317,"x":0.6712,"y":0.605,"nb":[318,329,327,328],"a":[2176,1920,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":318,"x":0.6919,"y":0.932,"nb":[317,329,327,328],"a":[2304,1920,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":319,"x":0.8661,"y":0.8356,"nb":[309,301,312,311],"a":[2432,1920,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":320,"x":0.9154,"y":0.4276,"nb":[322,302,332,314],"a":[0,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":321,"x":0.8784,"y":0.4825,"nb":[332,320,325,322],"a":[128,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":322,"x":1.0,"y":0.5095,"nb":[302,320,310,325],"a":[256,2048,128,76]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":323,"x":0.7575,"y":0.6614,"nb":[324,311,312,303],"a":[384,2048,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":324,"x":0.8506,"y":0.7592,"nb":[323,311,312,328],"a":[512,2048,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":325,"x":0.7558,"y":0.4121,"nb":[314,326,315,306],"a":[640,2048,128,81]},{"place":"Huntsville, Alabama","lat":34.66,"lon":-86.74,"cause":"obsolesce","ar":1.569,"i":326,"x":0.7684,"y":0.4277,"nb":[325,314,315,306],"a":[768,2048,128,81]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":327,"x":0.6752,"y":0.6351,"nb":[328,329,318,317],"a":[896,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":328,"x":0.7873,"y":0.8617,"nb":[327,324,323,329],"a":[1024,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":329,"x":0.748,"y":0.8512,"nb":[318,317,327,328],"a":[1152,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":330,"x":0.9094,"y":0.5749,"nb":[331,321,332,320],"a":[1280,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":331,"x":0.8143,"y":0.5184,"nb":[325,322,332,320],"a":[1408,2048,128,76]},{"place":"Memphis, Tennessee","lat":35.06,"lon":-90.15,"cause":"obsolesce","ar":1.683,"i":332,"x":0.9027,"y":0.4592,"nb":[321,320,325,322],"a":[1536,2048,128,76]},{"place":"Gainesville, Virginia","lat":38.8,"lon":-77.62,"cause":"obsolesce","ar":0.75,"i":333,"x":0.6212,"y":0.7731,"nb":[345,339,334,358],"a":[1664,2048,96,128]},{"place":"Gainesville, Virginia","lat":38.8,"lon":-77.62,"cause":"obsolesce","ar":0.75,"i":334,"x":0.5826,"y":0.8152,"nb":[339,345,21,292],"a":[1792,2048,96,128]},{"place":"The Dalles, Oregon","lat":45.6,"lon":-121.18,"cause":"obsolesce","ar":1.498,"i":335,"x":0.2308,"y":0.8277,"nb":[238,138,94,225],"a":[1920,2048,128,86]},{"cause":"obsolesce","ar":1.494,"i":336,"x":0.3464,"y":0.3572,"nb":[128,232,257,199],"a":[2048,2048,128,86]},{"ar":0.75,"i":337,"x":0.6108,"y":0.503,"nb":[114,347,152,121],"a":[2176,2048,96,128]},{"ar":1.5,"i":338,"x":0.413,"y":0.5942,"nb":[270,175,165,181],"a":[2304,2048,128,86]},{"place":"Gainesville, Virginia","lat":38.8,"lon":-77.62,"cause":"obsolesce","ar":0.75,"i":339,"x":0.6635,"y":0.9226,"nb":[334,150,176,333],"a":[2432,2048,96,128]},{"place":"Loudoun County, Virginia","lat":39.0,"lon":-77.5,"cause":"obsolesce","ar":1.333,"i":340,"x":0.1715,"y":0.7602,"nb":[93,207,224,138],"a":[0,2176,128,96]},{"cause":"obsolesce","ar":1.5,"i":341,"x":0.4646,"y":0.3053,"nb":[235,51,366,209],"a":[128,2176,128,86]},{"place":"Loudoun County, Virginia","lat":39.0,"lon":-77.5,"cause":"obsolesce","ar":2.206,"i":342,"x":0.2555,"y":0.2823,"nb":[123,199,95,257],"a":[256,2176,128,58]},{"place":"Loudoun County, Virginia","lat":39.0,"lon":-77.5,"cause":"obsolesce","ar":1.5,"i":343,"x":0.4734,"y":0.3721,"nb":[272,153,231,336],"a":[384,2176,128,86]},{"cause":"obsolesce","ar":1.5,"i":344,"x":0.5454,"y":0.2445,"nb":[127,235,78,261],"a":[512,2176,128,86]},{"place":"Gainesville, Virginia","lat":38.8,"lon":-77.62,"cause":"obsolesce","ar":0.75,"i":345,"x":0.5456,"y":0.8933,"nb":[333,334,339,292],"a":[640,2176,96,128]},{"place":"Central Valley, California","lat":36.6,"lon":-119.6,"cause":"redirect","ar":1.515,"i":346,"x":0.4061,"y":0.7826,"nb":[189,115,170,94],"a":[768,2176,128,84]},{"place":"Central Valley, California","lat":36.6,"lon":-119.6,"cause":"redirect","ar":0.75,"i":347,"x":0.5401,"y":0.5178,"nb":[291,263,141,215],"a":[896,2176,96,128]},{"place":"Pittsburgh, Pennsylvania","lat":40.44,"lon":-79.99,"cause":"construct","ar":2.0,"i":348,"x":0.2287,"y":0.2964,"nb":[199,128,232,285],"a":[1024,2176,128,64]},{"place":"Gainesville, Virginia","lat":38.8,"lon":-77.62,"cause":"obsolesce","ar":0.75,"i":349,"x":0.4897,"y":0.7414,"nb":[121,90,347,37],"a":[1152,2176,96,128]},{"cause":"obsolesce","ar":1.379,"i":350,"x":0.6371,"y":0.829,"nb":[150,292,190,356],"a":[1280,2176,128,93]},{"cause":"obsolesce","ar":0.792,"i":351,"x":0.8688,"y":0.5926,"nb":[50,40,147,59],"a":[1408,2176,101,128]},{"place":"Yuba Goldfields, California","lat":39.22,"lon":-121.36,"cause":"excavate","ar":1.673,"i":352,"x":0.1025,"y":0.2665,"nb":[96,108,285,280],"a":[1536,2176,128,77]},{"cause":"excavate","ar":1.55,"i":353,"x":0.296,"y":0.5392,"nb":[195,160,242,207],"a":[1664,2176,128,83]},{"cause":"obsolesce","ar":1.333,"i":354,"x":0.2993,"y":0.6059,"nb":[238,211,213,98],"a":[1792,2176,128,96]},{"cause":"obsolesce","ar":1.78,"i":355,"x":0.5693,"y":0.8451,"nb":[350,21,357,356],"a":[1920,2176,128,72]},{"cause":"obsolesce","ar":1.78,"i":356,"x":0.7696,"y":0.8772,"nb":[22,350,188,32],"a":[2048,2176,128,72]},{"cause":"obsolesce","ar":0.706,"i":357,"x":0.5759,"y":0.9061,"nb":[355,190,350,22],"a":[2176,2176,90,128]},{"cause":"obsolesce","ar":1.778,"i":358,"x":0.5307,"y":0.8119,"nb":[361,334,333,345],"a":[2304,2176,128,72]},{"cause":"obsolesce","ar":1.778,"i":359,"x":0.7185,"y":0.7342,"nb":[20,150,22,33],"a":[2432,2176,128,72]},{"place":"Arizona","lat":33.45,"lon":-112.07,"cause":"obsolesce","ar":1.333,"i":360,"x":0.5688,"y":0.4748,"nb":[231,290,131,181],"a":[0,2304,128,96]},{"cause":"obsolesce","ar":1.778,"i":361,"x":0.6387,"y":0.6608,"nb":[358,333,334,345],"a":[128,2304,128,72]},{"ar":1.465,"i":362,"x":0.4743,"y":0.1459,"nb":[75,61,66,100],"a":[256,2304,128,87]},{"ar":1.508,"i":363,"x":0.6342,"y":0.2953,"nb":[25,364,27,367],"a":[384,2304,128,85]},{"ar":1.508,"i":364,"x":0.6432,"y":0.267,"nb":[25,27,368,363],"a":[512,2304,128,85]},{"ar":1.508,"i":365,"x":0.4321,"y":0.2996,"nb":[366,153,253,237],"a":[640,2304,128,85]},{"ar":1.508,"i":366,"x":0.5281,"y":0.3628,"nb":[365,153,253,111],"a":[768,2304,128,85]},{"ar":1.508,"i":367,"x":0.6296,"y":0.343,"nb":[368,56,272,148],"a":[896,2304,128,85]},{"ar":1.508,"i":368,"x":0.617,"y":0.3187,"nb":[204,272,153,127],"a":[1024,2304,128,85]},{"ar":1.508,"i":369,"x":0.8118,"y":0.0991,"nb":[27,23,25,159],"a":[1152,2304,128,85]},{"place":"Mississippi River delta, Louisiana","lat":29.15,"lon":-89.25,"cause":"redirect","ar":1.0,"i":370,"x":0.3698,"y":0.4755,"nb":[110,173,38,44],"a":[1280,2304,128,128]}]</script>
+</section>
+
+<section id="postcard" class="text gut">
+  <div class="cols"><h2 class="d">your postcard</h2>
+    <div class="prose"><p>Made from your visit. The front is your descent, second by second. The back is what it came to. Below, the water and electricity it used, counted in squares.</p><p class="sig">Keep it, or let it evaporate.</p></div></div>
+  <div id="pcWrap" class="pcwrap"><figure><div id="pcWater" class="pc"></div><figcaption>water</figcaption></figure><figure><div id="pcPower" class="pc"></div><figcaption>electricity</figcaption></figure><figure><div id="pcFront" class="pc"></div><figcaption>front</figcaption></figure><figure><div id="pcBack" class="pc"></div><figcaption>back</figcaption></figure></div>
+  <div class="pcbtn"><button id="pcKeep" class="go" type="button">keep it</button><button id="pcEvap" class="ghost" type="button">let it evaporate</button><button id="pcCart" class="go" type="button">print &amp; post it, $5</button><p id="pcNote" aria-live="polite"></p></div>
+</section>
+
+<footer class="gut">
+  <div class="fcols">
+    <p class="d ftitle"><span>the</span><span>manufactured</span><span>sublime</span></p>
+    <div><h4>Symposium &amp; book release</h4><p>Dec.11.2027 ÷ 6:00–8:00pm</p><p>Field Book ÷ 12 Weir St</p><p>Silver Lake, CA</p></div>
+    <div><h4>Attend</h4><p>Free ÷ RSVP required</p><p>manufacturedsublime.com</p><p><a href="#symposium">rsvp</a></p></div>
+    <div><h4>On this site</h4><p><a href="#concept">concept</a></p><p><a href="#symposium">symposium</a></p><p><a href="#objects">objects</a></p><p><a href="#postcard">your postcard</a></p><p><a href="#guide">field guide</a></p></div>
+    <div><h4>Image credits</h4><p>Great Salt Lake, from the International Space Station: NASA</p><p>Mississippi River delta, Landsat 7: NASA Earth Observatory</p><p>Descent: NASA Earth Observatory (Landsat 8) ÷ Google Earth ÷ salt close-up: thefullonmonet, Pexels</p><p>Field guide: photographs from the book, each © its maker</p></div>
+  </div>
+  <div class="fbot"><p>© 2026 The Manufactured Sublime. All rights reserved.</p><p>No part of this site may be reproduced without permission. Third-party images remain the property of their owners.</p><p><a class="fup" href="#descent">back to the top</a></p></div>
+</footer>
+
+<div id="cost" aria-live="off"><span id="cv">0.0000 Wh ÷ 0.000 ml</span><button id="ast" aria-expanded="false" aria-controls="why" aria-label="How this is estimated">*</button></div>
+<div id="why" hidden><p>What this visit has cost so far, in electricity and water. It keeps running while the page is open.</p><p>Draft estimate: 0.81 kWh per GB transferred (Sustainable Web Design model), about 20 W for your screen while you look, and 1.8 litres of water per kWh used.</p><p>Method still being checked.</p></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const clamp=v=>Math.max(0,Math.min(1,v));
+const descent=$('#descent'),land=$('#land'),mark=$('#mark'),track=$('#track'),hint=$('#hint'),nav=$('#nav'),cost=$('#cost'),credit=$('#credit'),skip=$('#skip');
+const lays=$$('.lay'),A=lays.map(l=>+l.dataset.a),lines=$$('.line'),C=[.03,.24,.46,.63,.77],ZEND=.68,A0=110172,A1=30;
+const dust=$('#dust'),gl=$('#gl');
+let ticking=false,parts=null,crystal=0,morph=0,fall=0,tip=0;const cur={p:0,layer:0,inDescent:true};
+const altAt=p=>Math.exp(Math.log(A0)+(Math.log(A1)-Math.log(A0))*clamp(p/ZEND));
+const fadeIn=(alt,a)=>clamp(Math.log(a*1.8/alt)/Math.log(1.8/1.15));
+const s5=alt=>Math.max(1,Math.pow(90/alt,.45));
+function frame(){
+  ticking=false;
+  const r=descent.getBoundingClientRect(),p=clamp(-r.top/(r.height-innerHeight)),alt=altAt(p);
+  const d=clamp((p-.70)/.16);
+  const op=[1,fadeIn(alt,A[1]),fadeIn(alt,A[2]),fadeIn(alt,A[3]),fadeIn(alt,A[4]),clamp(Math.log(160/alt)/Math.log(160/90))];
+  lays.forEach((l,i)=>{
+    /* a layer is hidden only once something unmasked covers it: two layers further down, or the full-frame close-up */
+    const covered=op.slice(i+2).some(o=>o>=1)||(i===4&&op[5]>=1)||(i<5&&d>0)||d>=.99;
+    l.style.display=covered?'none':'';
+    if(covered)return;
+    const sc=i<5?A[i]/alt:s5(alt);
+    l.style.transform=`scale(${sc.toFixed(4)})`;
+    if(i)l.style.opacity=op[i].toFixed(3);
+  });
+  drawDust(d);
+  crystal=clamp((p-.855)/.04);morph=clamp((p-.86)/.08);fall=clamp((p-.93)/.03);tip=clamp((p-.955)/.035);
+  gl.style.opacity=clamp(crystal*3).toFixed(3);
+  if(crystal>0)startGL();
+  const lp=clamp((p-.955)/.04);
+  if(crystal>.15)land.classList.add('show');else if(crystal<=0)land.classList.remove('show');
+  lines.forEach((el,i)=>{
+    const t=(p-C[i])/.075,o=Math.max(0,1-Math.abs(t)*1.1);
+    el.style.opacity=(o*o*(3-2*o)).toFixed(3);
+    el.style.transform=`translateY(-50%) scale(${Math.pow(2.2,t).toFixed(3)})`;
+  });
+  mark.style.top=(p*track.clientHeight).toFixed(1)+'px';
+  track.style.opacity=(1-clamp((p-.84)/.08)).toFixed(3);
+  credit.style.opacity=(1-clamp((p-.86)/.06)).toFixed(3);
+  hint.style.opacity=p>.02?0:.8;
+  skip.style.opacity=(.75*(1-lp)).toFixed(3);skip.style.pointerEvents=lp>.5?'none':'';
+  const past=r.bottom<innerHeight*.5;
+  nav.classList.toggle('on',lp>.6||past);
+  costTone();
+  let li=0;op.forEach((o,i)=>{if(o>=.5)li=i});if(d>.05)li=6;cur.p=p;cur.layer=li;cur.inDescent=r.bottom>innerHeight*.5;
+}
+/* the picture is eaten away: a fractal front crosses it, drawn per pixel on the GPU at full resolution.
+   A crisp salt-pink stroke marks the edge; black is left behind. */
+let EG=null;
+function buildDust(){
+  const g=dust.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false});
+  if(!g){EG=false;return}
+  const vs=`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`;
+  const fs=`precision highp float;uniform vec2 R;uniform float T;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);vec2 u=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),u.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),u.x),u.y);}
+float needles(vec2 p,float w0){vec2 g=floor(p);float md=9.;for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 c=g+vec2(float(i),float(j));float a=h(c+3.1)*3.1416;vec2 o=c+vec2(h(c+7.),h(c+11.));vec2 d=p-o;d=mat2(cos(a),-sin(a),sin(a),cos(a))*d;vec2 b=vec2(.35+.55*h(c+1.3),w0*(.6+.8*h(c+5.)));vec2 q=abs(d)-b;md=min(md,length(max(q,0.))+min(max(q.x,q.y),0.));}return md;}
+float fbm(vec2 p){float v=0.,a=.5;for(int k=0;k<6;k++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+void main(){
+  vec2 uv=gl_FragCoord.xy/R;vec2 p=vec2(uv.x*R.x/R.y,uv.y)*3.2;
+  vec2 q=vec2(fbm(p+vec2(0.,0.)),fbm(p+vec2(5.2,1.3)));
+  float f=fbm(p+2.2*q);
+  float grad=uv.y*.9+abs(uv.x-.5)*.1;
+  float n1=needles(p*4.5,.035),n2=needles(p*10.+7.,.03);
+  float v=.5*f+.45*grad-.03*(1.-smoothstep(0.,.012,n1))-.02*(1.-smoothstep(0.,.01,n2));
+  float sp=n(p*38.);v-=.05*smoothstep(.9,1.,sp);
+  float u=v-T;
+  float px=1.2/R.y;
+  float eaten=1.-smoothstep(-px,px,u);
+  float sw=.011;
+  float stroke=smoothstep(-px,px,u)*(1.-smoothstep(sw-px,sw+px,u));
+  vec3 col=vec3(1.,.56,.66)*stroke;
+  float al=max(eaten,stroke);
+  gl_FragColor=vec4(col,al);
+}`;
+  const sh=(t,src)=>{const o=g.createShader(t);g.shaderSource(o,src);g.compileShader(o);return o};
+  const pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,vs));g.attachShader(pr,sh(g.FRAGMENT_SHADER,fs));g.linkProgram(pr);
+  if(!g.getProgramParameter(pr,g.LINK_STATUS)){EG=false;return}
+  g.useProgram(pr);const b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
+  const loc=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(loc);g.vertexAttribPointer(loc,2,g.FLOAT,false,0,0);
+  EG={g,R:g.getUniformLocation(pr,'R'),T:g.getUniformLocation(pr,'T'),w:0};
+}
+function drawDust(d){
+  if(d<=0){if(dust.style.opacity!=='0')dust.style.opacity='0';return}
+  if(EG===null)buildDust();
+  if(!EG){dust.style.opacity='1';return}
+  const dpr=Math.min(1.5,devicePixelRatio||1),w=Math.round(innerWidth*dpr),h=Math.round(innerHeight*dpr);
+  if(dust.width!==w||dust.height!==h){dust.width=w;dust.height=h}
+  const g=EG.g;g.viewport(0,0,w,h);g.uniform2f(EG.R,w,h);g.uniform1f(EG.T,-.08+d*1.18);
+  g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,3);
+  dust.style.opacity='1';
+}
+/* one halite cluster: interlocking cubes, glassy and faintly violet. It falls, then its cubes
+   shrink and pour into a square glass salt shaker that tilts and turns slowly */
+let xtDone=false;
+let R3=null,scene,camera,salt,shaker,spin,view,pivot,shadow,xt,sand,glint,sandData,running=false,cubes=[],M={};const FLOOR=-2.2,SC=1.0,HW=.65,G=9,K=3.2,BAL=Math.atan(.65/1.5),S={on:false},H0=1.05;const tStart=performance.now();
+function initGL(){
+  if(!window.THREE)return false;
+  const T=THREE;
+  R3=new T.WebGLRenderer({antialias:true,alpha:true});R3.setPixelRatio(Math.min(2,devicePixelRatio||1));
+  gl.appendChild(R3.domElement);
+  scene=new T.Scene();camera=new T.PerspectiveCamera(30,1,.1,50);camera.position.set(0,0,15.5);
+  scene.add(new T.HemisphereLight(0xe9e4f0,0x1a1a1f,.55));
+  const key=new T.DirectionalLight(0xffffff,1.15);key.position.set(-3,5,5);scene.add(key);
+  const rim=new T.DirectionalLight(0xc9c2ff,.7);rim.position.set(4,-1,-4);scene.add(rim);
+  const fill=new T.PointLight(0xffffff,.75,22);fill.position.set(2,2,6);scene.add(fill);
+  M.crys=new T.MeshPhysicalMaterial({color:0xa49daf,roughness:.18,metalness:0,clearcoat:1,clearcoatRoughness:.2,transparent:true,opacity:.62});
+  M.edge=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.4});
+  salt=new T.Group();
+  let s=5;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  const add=(w,h,dd,x,y,z)=>{const g=new T.BoxGeometry(w,h,dd),m=new T.Mesh(g,M.crys);m.position.set(x,y,z);salt.add(m);const e=new T.LineSegments(new T.EdgesGeometry(g),M.edge);e.position.copy(m.position);salt.add(e);
+    cubes.push({m,e,p0:m.position.clone(),t:new T.Vector3((rnd()-.5)*.8,-1.05+rnd()*1.55,(rnd()-.5)*.8)})};
+  add(2,1.8,1.9,0,0,0);
+  for(let i=0;i<34;i++){
+    const f=Math.floor(rnd()*6),sz=.25+rnd()*.75,w=sz*(.8+rnd()*.5),h=sz*(.8+rnd()*.5),dd=sz*(.8+rnd()*.5),u=(rnd()-.5)*1.7,v=(rnd()-.5)*1.6,o=.55+rnd()*.35;
+    const P=[[o+w/4,u,v],[-o-w/4,u,v],[u,.9*o+h/4,v],[u,-.9*o-h/4,v],[u,v,.95*o+dd/4],[u,v,-.95*o-dd/4]][f];
+    add(w,h,dd,P[0],P[1],P[2]);
+  }
+  scene.add(salt);
+  /* the shaker: rounded square glass body, a short neck, a ridged metal cap with holes, white salt inside */
+  M.glass=new T.MeshPhysicalMaterial({color:0xf4f6f8,roughness:.02,metalness:0,clearcoat:1,clearcoatRoughness:.05,transparent:true,opacity:0,side:T.DoubleSide,depthWrite:false});
+  M.gedge=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:0});
+  M.metal=new T.MeshStandardMaterial({color:0xe9ebee,roughness:.22,metalness:.25,transparent:true,opacity:0});
+  M.dark=new T.MeshBasicMaterial({color:0x111111,transparent:true,opacity:0});
+  const gc=document.createElement('canvas');gc.width=gc.height=256;{const x=gc.getContext('2d'),im=x.createImageData(256,256);for(let i=0;i<im.data.length;i+=4){const v=232+Math.random()*23;im.data[i]=v;im.data[i+1]=v-1;im.data[i+2]=v-3;im.data[i+3]=255}x.putImageData(im,0,0)}
+  const gt=new T.CanvasTexture(gc);gt.wrapS=gt.wrapT=T.RepeatWrapping;gt.repeat.set(3,4);
+  M.salt=new T.MeshStandardMaterial({color:0xffffff,map:gt,roughness:1,metalness:0,emissive:0x3a3836,transparent:true,opacity:0});
+  const rr=(w,r)=>{const sh=new T.Shape(),h=w/2;sh.moveTo(-h+r,-h);sh.lineTo(h-r,-h);sh.quadraticCurveTo(h,-h,h,-h+r);sh.lineTo(h,h-r);sh.quadraticCurveTo(h,h,h-r,h);sh.lineTo(-h+r,h);sh.quadraticCurveTo(-h,h,-h,h-r);sh.lineTo(-h,-h+r);sh.quadraticCurveTo(-h,-h,-h+r,-h);return sh};
+  const prism=(w,r,hgt,mat)=>{const g=new T.ExtrudeGeometry(rr(w,r),{depth:hgt,bevelEnabled:false,curveSegments:8});g.rotateX(-Math.PI/2);g.translate(0,-hgt/2,0);return new T.Mesh(g,mat)};
+  spin=new T.Group();
+  const body=prism(1.3,.16,2.3,M.glass);body.position.y=-.35;spin.add(body);
+  const be=new T.LineSegments(new T.EdgesGeometry(body.geometry,30),M.gedge);be.position.copy(body.position);spin.add(be);
+  M.hl=new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:0,depthWrite:false});
+  [[-.5,.045],[.42,.02]].forEach(([x,w])=>{const st=new T.Mesh(new T.PlaneGeometry(w,2.05),M.hl);st.position.set(x,-.35,.66);spin.add(st)});
+  const sf=prism(1.12,.1,1.75,M.salt);sf.position.y=-.6;spin.add(sf);M.fill=sf;
+  const neck=new T.Mesh(new T.CylinderGeometry(.5,.62,.22,40,1,true),M.glass);neck.position.y=.9;spin.add(neck);
+  const cap=new T.Mesh(new T.CylinderGeometry(.56,.56,.42,48),M.metal);cap.position.y=1.21;spin.add(cap);
+  for(let k=0;k<5;k++){const ring=new T.Mesh(new T.TorusGeometry(.565,.012,6,48),M.metal);ring.rotation.x=Math.PI/2;ring.position.y=1.04+k*.075;spin.add(ring)}
+  for(let k=0;k<9;k++){const a=k/9*6.283,rad=k?.26:0,h=new T.Mesh(new T.CircleGeometry(.035,12),M.dark);h.rotation.x=-Math.PI/2;h.position.set(Math.cos(a)*rad,1.425,Math.sin(a)*rad);spin.add(h)}
+  /* world: a floor seen slightly from above; the shaker hangs from a pivot on its bottom right edge */
+  view=new T.Group();view.rotation.set(.3,-.5,0);scene.add(view);
+  const glow=(a,b,inner)=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,inner);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,256,256);return new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,opacity:0})};
+  M.pool=glow(0,0,'rgba(255,255,255,.16)');M.shadow=glow(0,0,'rgba(0,0,0,.9)');
+  const pool=new T.Mesh(new T.PlaneGeometry(9,6),M.pool);pool.rotation.x=-Math.PI/2;pool.position.set(1.4,FLOOR,0);view.add(pool);
+  shadow=new T.Mesh(new T.PlaneGeometry(1,1),M.shadow);shadow.rotation.x=-Math.PI/2;shadow.position.y=FLOOR+.005;view.add(shadow);
+  pivot=new T.Group();view.add(pivot);
+  const inner=new T.Group();inner.scale.setScalar(SC);inner.position.set(-HW*SC,1.5*SC,0);inner.add(spin);pivot.add(inner);
+  shaker=pivot;
+  M.q=new T.Quaternion();M.q0=new T.Quaternion();M.e=new T.Euler();M.v=new T.Vector3();
+  /* one halite crystal, as under a microscope: a clear cube, a cube within it, and the stepped hopper rims on every face */
+  {const T=THREE;xt=new T.Group();
+   M.xg=new T.MeshPhysicalMaterial({color:0xf1f3f6,roughness:.04,metalness:0,clearcoat:1,clearcoatRoughness:.05,transparent:true,opacity:.26,side:T.DoubleSide,depthWrite:false});
+   M.xl=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.9});M.xl2=new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.45});
+   const cube=(sz,x,y,z)=>{const g=new T.Group(),b=new T.BoxGeometry(sz,sz,sz);g.add(new T.Mesh(b,M.xg));g.add(new T.LineSegments(new T.EdgesGeometry(b),M.xl));
+     const inner=new T.BoxGeometry(sz*.62,sz*.62,sz*.62);g.add(new T.LineSegments(new T.EdgesGeometry(inner),M.xl2));
+     [.86,.74].forEach(f=>{const q=sz*f/2,h=sz/2+.001,pts=[];
+       [[0,0,h],[0,0,-h]].forEach(([,,zz])=>{pts.push(-q,-q,zz,q,-q,zz,q,-q,zz,q,q,zz,q,q,zz,-q,q,zz,-q,q,zz,-q,-q,zz)});
+       [[h],[-h]].forEach(([xx])=>{pts.push(xx,-q,-q,xx,q,-q,xx,q,-q,xx,q,q,xx,q,q,xx,-q,q,xx,-q,q,xx,-q,-q)});
+       [[h],[-h]].forEach(([yy])=>{pts.push(-q,yy,-q,q,yy,-q,q,yy,-q,q,yy,q,q,yy,q,-q,yy,q,-q,yy,q,-q,yy,-q)});
+       const lg=new T.BufferGeometry();lg.setAttribute('position',new T.Float32BufferAttribute(pts,3));g.add(new T.LineSegments(lg,M.xl2))});
+     g.position.set(x,y,z);return g};
+   xt.add(cube(1.6,0,0,0));const c2=cube(.55,.98,-.52,.35);c2.rotation.set(.3,.5,.1);xt.add(c2);const c3=cube(.32,-.86,.66,-.2);c3.rotation.set(.6,.2,.4);xt.add(c3);
+   xt.scale.setScalar(.85);scene.add(xt);
+   /* sand: the crystal comes apart into grains that drift down and go out; a few catch the light */
+   const N=1400,pos=new Float32Array(N*3),P0=[],V=[];let s=17;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+   for(let k=0;k<N;k++){const p=[(rnd()-.5)*1.36,(rnd()-.5)*1.36,(rnd()-.5)*1.36],v=[(rnd()-.5)*1.6,rnd()*.6-.1,(rnd()-.5)*1.6];P0.push(p);V.push(v)}
+   const sg=new T.BufferGeometry();sg.setAttribute('position',new T.BufferAttribute(pos,3));
+   const dot=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.6)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new T.CanvasTexture(c)})();
+   M.sand=new T.PointsMaterial({color:0xf4f2ee,size:.028,sizeAttenuation:true,transparent:true,opacity:0,depthWrite:false});
+   sand=new T.Points(sg,M.sand);scene.add(sand);
+   const G2=new T.BufferGeometry(),gp=new Float32Array(60*3);G2.setAttribute('position',new T.BufferAttribute(gp,3));
+   M.glint=new T.PointsMaterial({color:0xffffff,size:.16,map:dot,sizeAttenuation:true,transparent:true,opacity:0,depthWrite:false,blending:T.AdditiveBlending});
+   glint=new T.Points(G2,M.glint);scene.add(glint);sandData={P0,V,N};}
+  return true;
+}
+function sizeGL(){const w=gl.clientWidth||600,h=gl.clientHeight||400;R3.setSize(w,h,false);view.position.x=0;camera.aspect=w/h;camera.fov=w/h<.9?69:49.6;camera.updateProjectionMatrix()}
+function startGL(){
+  if(!R3){if(!initGL())return;sizeGL();addEventListener('resize',sizeGL)}
+  if(running)return;running=true;requestAnimationFrame(loopGL);
+}
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+/* real time, once started: the crystal falls under gravity, turning, hits the ground and breaks into sand;
+   the grains splash outward, bounce once or twice, slide to rest, and fade away. Then the title. */
+const XS={st:0};
+function loopGL(now){
+  if(crystal<=0){running=false;XS.st=0;xtDone=false;xt.visible=false;sand.visible=glint.visible=false;R3.render(scene,camera);return}
+  salt.visible=false;shaker.visible=false;M.pool.opacity=0;M.shadow.opacity=0;
+  const D=sandData,FL=-1.35,HALF=.68,g=11;
+  if(XS.st===0){Object.assign(XS,{st:1,y:9,vy:0,rx:.4,ry:.7,rz:.1,wx:1.7,wy:2.4,wz:.9,last:now,t:0});
+    if(still){XS.st=4}
+    xt.visible=true;M.xg.opacity=.26;M.xl.opacity=.9;M.xl2.opacity=.45;xt.scale.setScalar(.85);sand.visible=glint.visible=false}
+  let dt=Math.min(.05,(now-XS.last)/1000);XS.last=now;
+  const pa=sand.geometry.attributes.position.array,ga=glint.geometry.attributes.position.array;
+  while(dt>0){const st=Math.min(dt,1/240);dt-=st;
+    if(XS.st===1){XS.vy-=g*.55*st;XS.y+=XS.vy*st;XS.rx+=XS.wx*st;XS.ry+=XS.wy*st;XS.rz+=XS.wz*st;
+      if(XS.y<-9.5){XS.st=4;xt.visible=false;xtDone=true}
+      if(false){
+        const q=new THREE.Euler(XS.rx,XS.ry,XS.rz),v3=new THREE.Vector3(),sp=Math.min(3.2,-XS.vy*.32);D.p=[];D.v=[];D.rest=new Uint8Array(D.N);
+        for(let k=0;k<D.N;k++){const p=D.P0[k];v3.set(p[0]*.85,p[1]*.85,p[2]*.85).applyEuler(q);
+          const a=Math.atan2(v3.z,v3.x)+(D.V[k][0]*.6),r=Math.hypot(v3.x,v3.z)+.05,sp2=sp*(.25+Math.abs(D.V[k][2])*.6);
+          D.p.push([v3.x,XS.y+v3.y,v3.z]);D.v.push([Math.cos(a)*sp2*(.5+r),Math.max(0,(v3.y+.6))*sp*.45*(.4+Math.abs(D.V[k][1])),Math.sin(a)*sp2*(.5+r)])}
+        xt.visible=false;sand.visible=glint.visible=true}}
+    else if(XS.st===2||XS.st===3){XS.t+=st;
+      for(let k=0;k<D.N;k++){if(D.rest[k])continue;const p=D.p[k],v=D.v[k];v[1]-=g*st;p[0]+=v[0]*st;p[1]+=v[1]*st;p[2]+=v[2]*st;
+        if(p[1]<=FL){p[1]=FL;if(Math.abs(v[1])>.6){v[1]=-v[1]*.22;v[0]*=.55;v[2]*=.55}else{v[1]=0;v[0]*=.9;v[2]*=.9;if(Math.hypot(v[0],v[2])<.02)D.rest[k]=1}}}
+      if(XS.t>1.6)XS.st=3}}
+  xt.position.set(0,XS.y,0);xt.rotation.set(XS.rx,XS.ry,XS.rz);
+  if(XS.st>=2&&D.p){for(let k=0;k<D.N;k++){pa[k*3]=D.p[k][0];pa[k*3+1]=D.p[k][1];pa[k*3+2]=D.p[k][2]}
+    for(let k=0;k<60;k++){const m=k*23;ga[k*3]=pa[m*3];ga[k*3+1]=pa[m*3+1]+.01;ga[k*3+2]=pa[m*3+2]}
+    sand.geometry.attributes.position.needsUpdate=true;glint.geometry.attributes.position.needsUpdate=true}
+  const t=(now-tStart)/1000,fade=XS.st<2?0:1-clamp((XS.t-1.5)/1.4);
+  M.sand.opacity=.9*fade;M.glint.opacity=fade*(.45+.55*Math.abs(Math.sin(t*7)));
+  if(XS.st>=2&&fade<=0){sand.visible=glint.visible=false;xtDone=true}
+  R3.render(scene,camera);
+  bump(15/3600/60);
+  requestAnimationFrame(loopGL);
+}
+/* loading: altitude falls from 110,172 m to 0 m as the descent's pictures arrive; 0 m is 100 % */
+{const ld=$('#load'),bar=$('#bar i'),av=$('#altv'),ims=$$('.lay img'),t0=performance.now();let shown=0,target=0,forced=false,gone=false;
+ const loaded=()=>ims.filter(im=>im.complete&&im.naturalWidth).length;
+ const tick=now=>{
+   if(gone)return;
+   const crit=ims.slice(0,3).every(im=>im.complete);
+   target=forced||crit?1:Math.min(.92,loaded()/ims.length);
+   shown+=(target-shown)*(target===1?.09:.05);if(target===1&&shown>.995)shown=1;
+   const alt=shown>=1?0:Math.max(0,Math.round(Math.pow(110173,1-shown)-1));
+   av.textContent=alt.toLocaleString('en-US')+' m';bar.style.width=((1-shown)*100).toFixed(2)+'%';
+   if(shown>=1&&now-t0>700){gone=true;setTimeout(()=>{ld.classList.add('out');setTimeout(()=>ld.remove(),800)},250);return}
+   requestAnimationFrame(tick)};
+ requestAnimationFrame(tick);setTimeout(()=>forced=true,2400)}
+/* the cursor is ÷ in the sublime font, inverted against what lies under it; the system cursor stays until a mouse moves */
+{const c=$('#cur');
+ const mv=e=>{if(e.pointerType&&e.pointerType!=='mouse')return;document.documentElement.classList.add('hascur');c.style.opacity='1';c.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0)`};
+ addEventListener('pointermove',mv,{passive:true});
+ document.addEventListener('mouseleave',()=>c.style.opacity='0');
+ addEventListener('pointerover',e=>c.classList.toggle('big',!!(e.target.closest&&e.target.closest('a,button,label,summary,[role=button],#mosaic i'))))}
+/* the title sits in a square at the centre of the screen: "the" and "sublime" flush right, "manu" left,
+   "factured" stepped in; set as large as the square allows, with the gaps of the reference layout */
+function fitTitle(){
+  const land=$('#land'),h=land.querySelector('h1'),cs=getComputedStyle(land),meta=land.querySelector('.meta');
+  const W=land.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+  const H=land.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-(meta&&innerWidth<700?meta.offsetHeight+22:0);
+  const S=Math.min(W,H);
+  h.style.transform='none';h.style.width='auto';h.style.fontSize='100px';
+  const wide=Math.max(...[...h.children].map(x=>x.offsetWidth))/100;
+  const g1=.2,g2=.34,tall=4*.84+g1+g2;
+  const fs=Math.min(W*(innerWidth<700?1:.98)/wide,H*1.06/tall);
+  h.style.fontSize=fs.toFixed(1)+'px';h.style.setProperty('--g1',g1+'em');h.style.setProperty('--g2',g2+'em');
+  h.style.width=Math.min(W,Math.max(wide*fs*1.12,W*(innerWidth<700?1:.9))).toFixed(1)+'px';
+}
+fitTitle();(document.fonts&&document.fonts.ready||Promise.resolve()).then(fitTitle);addEventListener('resize',fitTitle);
+function costTone(){
+  const r=cost.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+  cost.style.visibility='hidden';const el=document.elementFromPoint(x,y);cost.style.visibility='';
+  const dark=!el||!!el.closest('#descent,.bleed,.cstage,footer,#load');
+  cost.classList.toggle('ink',!dark);
+}
+{const cp=$('#concept'),st=cp.querySelector('.cstage'),q=cp.querySelector('.cquote'),ps=[...cp.querySelectorAll('.ctext p')];
+ const cf=()=>{const r=cp.getBoundingClientRect(),p=clamp(-r.top/(r.height-innerHeight));
+  q.style.opacity=(1-clamp((p-.06)/.14)).toFixed(3);{const o=1-clamp((p-.8)/.14);cp.querySelector('.ctext').style.opacity=o.toFixed(3)}st.style.setProperty('--sh',clamp((p-.12)/.15).toFixed(3));
+  ps.forEach((el,k)=>{const t=clamp((p-.22-k*.16)/.14),e=t*t*(3-2*t);el.style.opacity=e.toFixed(3);el.style.transform=`translateY(${((1-e)*40).toFixed(1)}px)`})};
+ addEventListener('scroll',()=>requestAnimationFrame(cf),{passive:true});addEventListener('resize',cf);cf()}
+/* fallback where text-wrap:pretty is missing: tie the last two words of each paragraph together */
+function noWidows(root){root.querySelectorAll('p,li,figcaption,h3').forEach(el=>{
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let last=null;while(w.nextNode())if(w.currentNode.nodeValue.trim())last=w.currentNode;
+  if(!last)return;const m=last.nodeValue.match(/^([\s\S]*\S)\s+(\S+\s*)$/);if(m&&m[2].trim().length<16)last.nodeValue=m[1]+'\u00a0'+m[2]})}
+noWidows(document);
+{const sp=$('#symposium'),items=[...sp.querySelectorAll('.ruler li')];const ruler=sp.querySelector('.ruler');
+ const simg=sp.querySelector('.ph');const sf=()=>{const r=sp.getBoundingClientRect();const cr=$('#concept').getBoundingClientRect(),cpP=clamp(-cr.top/(cr.height-innerHeight)),fx=r.top>0&&r.top<innerHeight*2.2;simg.classList.toggle('fx',fx);simg.style.opacity=r.top<=0?'1':fx?(t=>t*t*(3-2*t))(clamp((cpP-.82)/.18)).toFixed(3):'0';const p=clamp(-r.top/Math.max(1,r.height-innerHeight));const ss=t=>t*t*(3-2*t);ruler.classList.toggle('fx',fx);ruler.style.opacity=r.top<=0?'1':fx?ss(clamp(1-r.top/(innerHeight*.6))).toFixed(3):'0';const pinned=r.top<=0,n=items.length;items.forEach((li,k)=>li.classList.toggle('on',(pinned&&p>=.03+k/(n-1)*.82)||r.bottom<innerHeight))};
+ addEventListener('scroll',()=>requestAnimationFrame(sf),{passive:true});addEventListener('resize',sf);sf()}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+addEventListener('resize',()=>{parts=null;frame()});
+
+/* objects */
+const O=[['the book','hardcover, 21 × 13 in open','$65',''],['postcards','set of eight, 6 × 4 in','$18','o-postcards.jpg'],['bookmark','a scale bar in altitude, 2 × 8 in','$6','o-bookmark.jpg'],['poster','the sites of the book, 18 × 24 in','$30','o-poster.jpg']];
+$('#objs').innerHTML=O.map((o,k)=>`<div class="obj rv" style="--dl:${(k*.18).toFixed(2)}s"><div class="sw">${o[3]?`<img src="${o[3]}" alt="${o[0]}" decoding="async" onload="this.classList.add('ld')">`:''}</div><div class="orow"><h3>${o[0]}</h3><span class="price">${o[2]}</span></div><p>${o[1]}</p><button class="pre" type="button" data-k="${k}">pre-order</button></div>`).join('');
+$$('#objs img').forEach(i=>{if(i.complete&&i.naturalWidth)i.classList.add('ld')});
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px',threshold:.01});$$('.rv').forEach(el=>io.observe(el))}
+/* cart: a local prototype. The cart and any orders live in this browser's storage; nothing is sent or charged. */
+{const KEY='tms-cart',drawer=$('#cart'),scrim=$('#scrim'),items=$('#cartItems'),del=$('#cDel'),co=$('#co'),view=$('#cartView'),done=$('#done');
+ const info=c=>c.custom?{name:c.name,sub:c.sub,price:c.price,thumb:c.thumb||'d0.jpg'}:{name:O[c.k][0],sub:O[c.k][1],price:+O[c.k][2].replace(/[^\d.]/g,''),thumb:O[c.k][3]||'salt.jpg'},money=n=>'$'+n;
+ let cart=[];try{cart=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+ cart=cart.filter(c=>(c.custom||O[c.k])&&c.q>0);
+ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}};
+ const sums=()=>{const sub=cart.reduce((s,c)=>s+info(c).price*c.q,0),ship=cart.length&&del.value==='ship'?6:0;return{sub,ship,tot:sub+ship}};
+ function render(){
+  const n=cart.reduce((s,c)=>s+c.q,0);$$('[data-count]').forEach(el=>el.textContent=n);
+  items.innerHTML=cart.length?cart.map((c,i)=>{const f=info(c);return`<div class="ci"><div class="th${c.custom?' card':''}" style="background-image:url('${f.thumb}')"></div><div><b>${f.name}</b><span class="sub">${f.sub}</span><div class="q"><button type="button" data-i="${i}" data-d="-1" aria-label="One fewer">−</button><span>${c.q}</span><button type="button" data-i="${i}" data-d="1" aria-label="One more">+</button><button class="rm" type="button" data-rm="${i}">remove</button></div></div><span class="pr">${money(f.price*c.q)}</span></div>`}).join(''):'<p class="empty">Nothing here yet. Start with the book.</p>';
+  const t=sums();$('#cSub').textContent=money(t.sub);$('#cShip').textContent=t.ship?money(t.ship):'free';$('#cTot').textContent=money(t.tot);$('#cGo').disabled=!cart.length}
+ function open(){view.style.display='contents';co.hidden=true;done.hidden=true;drawer.classList.add('on');scrim.classList.add('on');drawer.setAttribute('aria-hidden','false')}
+ function close(){drawer.classList.remove('on');scrim.classList.remove('on');drawer.setAttribute('aria-hidden','true')}
+ $('#objs').addEventListener('click',e=>{const b=e.target.closest('.pre');if(!b)return;const k=+b.dataset.k,c=cart.find(x=>x.k===k);
+  if(c)c.q++;else cart.push({k,q:1});save();render();b.textContent='added';b.classList.add('added');clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent='pre-order';b.classList.remove('added')},1600);open()});
+ items.addEventListener('click',e=>{const q=e.target.closest('[data-d]'),r=e.target.closest('[data-rm]');
+  if(q){const c=cart[+q.dataset.i];c.q+=+q.dataset.d;if(c.q<1)cart.splice(+q.dataset.i,1)}
+  if(r)cart.splice(+r.dataset.rm,1);if(q||r){save();render()}});
+ document.addEventListener('click',e=>{if(e.target.closest('[data-cart]'))open();if(e.target.closest('[data-close]')||e.target===scrim)close()});
+ addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ del.addEventListener('change',render);
+ window.TMSCart={add(item){cart.push({...item,custom:true,q:1});save();render();open()}};
+ $('#cGo').addEventListener('click',()=>{view.style.display='none';co.hidden=false;$('#coAddrL').hidden=del.value!=='ship';$('#coErr').textContent='';$('#coName').focus()});
+ $('#coBack').addEventListener('click',()=>{co.hidden=true;view.style.display='contents'});
+ co.addEventListener('submit',e=>{e.preventDefault();const nm=$('#coName').value.trim(),em=$('#coEmail').value.trim(),ship=del.value==='ship',ad=$('#coAddr').value.trim();
+  if(!nm||!/^\S+@\S+\.\S+$/.test(em)||(ship&&!ad)){$('#coErr').textContent=ship&&!ad?'Add a name, an email and an address.':'Add a name and an email.';return}
+  const t=sums(),id='TMS-'+Date.now().toString(36).toUpperCase().slice(-6);
+  try{const L=JSON.parse(localStorage.getItem('tms-orders')||'[]');L.push({id,at:new Date().toISOString(),items:cart.map(c=>({item:info(c).name,qty:c.q,each:info(c).price})),delivery:del.value,total:t.tot});localStorage.setItem('tms-orders',JSON.stringify(L))}catch(err){}
+  co.hidden=true;done.hidden=false;
+  done.innerHTML=`<p>Thank you, ${nm.split(' ')[0].replace(/[<>&"]/g,'')}.</p><p>Pre-order <b>${id}</b>, ${money(t.tot)} in all.</p><p>${ship?'It ships from Los Angeles after the release.':'We hold it for you at Field Book, 12 Weir St, Silver Lake, on Dec.11.2027, 6:00–8:00pm.'}</p><p class="cnote">A prototype: no payment was taken and nothing was sent.</p><button class="cgo" type="button" data-close>close</button>`;
+  cart=[];save();render();co.reset()});
+ render()}
+
+/* field guide: every photograph in the book as one cloud on black. By look: placed by a machine that compares
+   only colour and texture. By cause: regrouped by what made each place. Click one to bring it forward. */
+{const sec=$('#guide'),cv=$('#fgc'),ctx=cv.getContext('2d'),info=$('#fgInfo'),bL=$('#bLook'),bC=$('#bCause');
+ let M=[],atlas=new Image(),W=0,H=0,DPR=1,S=40,mode='look',from=null,to=null,tw=1,t0=0,hover=-1,foc=-1,fz=0,big=null,ready=false;
+ const ORDER=['evaporate','excavate','construct','redirect','drain','contain','abandon','obsolesce','not stated'];
+ let s=13;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+ function size(){const r=sec.getBoundingClientRect();DPR=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;S=Math.sqrt(W*H*.9/Math.max(1,M.length));if(ready){to=layout(mode);from=to.map(p=>({...p}));tw=1;draw()}}
+ function look(){const px=W*.06,py=H*.22;return M.map(m=>({x:px+m.x*(W-2*px),y:py+(1-m.y)*(H-py-H*.15)}))}
+ function cause(){const g={};M.forEach((m,k)=>{const c=m.cause||'not stated';(g[c]=g[c]||[]).push(k)});const keys=ORDER.filter(c=>g[c]);
+   const cols=W<700?2:5,rows=Math.ceil(keys.length/cols),cw=(W*.9)/cols,ch=(H*.66)/rows,out=[];this_labels=[];
+   keys.forEach((c,ci)=>{const ids=g[c].sort((a,b)=>M[a].x-M[b].x),n=ids.length,cx=W*.05+cw*(ci%cols)+cw/2,cy=H*.28+ch*Math.floor(ci/cols)+ch/2;
+     const q=Math.ceil(Math.sqrt(n*1.4)),cell=Math.min(S*.62,(cw*.86)/q),rq=Math.ceil(n/q);
+     ids.forEach((k,j)=>{out[k]={x:cx+(j%q-(q-1)/2)*cell,y:cy+(Math.floor(j/q)-(rq-1)/2)*cell*.8,sc:.62}});
+     this_labels.push({c,n,x:cx-(q-1)/2*cell-cell/2,y:cy-(rq-1)/2*cell*.8-cell*.6})});
+   return out}
+ let this_labels=[];
+ function layout(md){return md==='look'?look():cause()}
+ const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+ function pos(k){const a=from[k],b=to[k],e=ease(tw);return{x:a.x+(b.x-a.x)*e,y:a.y+(b.y-a.y)*e,sc:(a.sc||1)+((b.sc||1)-(a.sc||1))*e}}
+ function rect(k){const m=M[k],p=pos(k),sz=S*m.v*p.sc,w=sz*Math.sqrt(m.ar),h=sz/Math.sqrt(m.ar);return{x:p.x-w/2,y:p.y-h/2,w,h}}
+ function cam(){if(foc<0||fz<=0)return{z:1,ox:0,oy:0};const r=rect(foc),f=ease(fz),z=1+.22*f,cx=r.x+r.w/2,cy=r.y+r.h/2;return{z,ox:(W/2-cx)*.35*f,oy:(H/2-cy)*.35*f,cx,cy}}
+ function scr(r,c){if(c.z===1&&!c.ox)return r;return{x:(r.x-c.cx)*c.z+c.cx+c.ox,y:(r.y-c.cy)*c.z+c.cy+c.oy,w:r.w*c.z,h:r.h*c.z}}
+ function bigRect(){const r=rect(foc),c=cam(),q=scr(r,c),m=M[foc],L=Math.min(W*.42,H*.56),w=m.ar>=1?L:L*m.ar,h=m.ar>=1?L/m.ar:L,e=ease(fz);
+   const cx=Math.min(Math.max(q.x+q.w/2,w/2+W*.06),W-w/2-W*.28),cy=Math.min(Math.max(q.y+q.h/2,h/2+H*.14),H-h/2-H*.1);
+   return{x:q.x+(cx-w/2-q.x)*e,y:q.y+(cy-h/2-q.y)*e,w:q.w+(w-q.w)*e,h:q.h+(h-q.h)*e}}
+ function draw(){
+  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);if(!ready)return;
+  const c=cam(),nb=foc>=0?M[foc].nb:[],fe=ease(fz);
+  for(let k=0;k<M.length;k++){if(k===foc)continue;const m=M[k],r=scr(rect(k),c);
+    ctx.globalAlpha=foc>=0?(nb.includes(k)?1-.4*fe:1-.78*fe):1;ctx.drawImage(atlas,m.a[0],m.a[1],m.a[2],m.a[3],r.x,r.y,r.w,r.h);
+    if(foc>=0&&nb.includes(k)&&fe>.4){ctx.globalAlpha=(fe-.4)/.6;ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(r.x-2,r.y-2,r.w+4,r.h+4)}}
+  ctx.globalAlpha=1;
+  if(hover>=0&&foc<0){const r=scr(rect(hover),c);ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.strokeRect(r.x-2,r.y-2,r.w+4,r.h+4)}
+  if(mode==='cause'&&tw>.6&&foc<0){ctx.globalAlpha=(tw-.6)/.4;ctx.font='500 13px '+getComputedStyle(document.body).fontFamily;ctx.textBaseline='bottom';
+    this_labels.forEach(l=>{const t=l.c,w=ctx.measureText(t).width;ctx.fillStyle='#fff';ctx.fillRect(l.x,l.y-19,w+12,19);ctx.fillStyle='#000';ctx.fillText(t,l.x+6,l.y-3)});ctx.globalAlpha=1}
+  if(foc>=0){const m=M[foc],b=bigRect();if(big&&big.complete&&big.naturalWidth)ctx.drawImage(big,b.x,b.y,b.w,b.h);else ctx.drawImage(atlas,m.a[0],m.a[1],m.a[2],m.a[3],b.x,b.y,b.w,b.h);
+    info.style.left=Math.min(b.x+b.w+16,W-220)+'px';info.style.top=(b.y+b.h)+'px';info.style.opacity=fz>.92?1:0}
+ }
+ let lastN=0;function loop(now){let go=false;const dt=lastN?Math.min(50,now-lastN):16;lastN=now;if(tw<1){tw=Math.min(1,(now-t0)/1300);go=true}
+   if(foc>=0&&!closing&&fz<1){fz=Math.min(1,fz+dt/1500);go=true}
+   draw();if(go)requestAnimationFrame(loop);else{lastN=0;looping=false}}
+ let looping=false;const kick=()=>{if(!looping){looping=true;requestAnimationFrame(loop)}};
+ function setMode(md){if(md===mode)return;from=M.map((_,k)=>pos(k));mode=md;to=layout(md);tw=0;t0=performance.now();
+   bL.setAttribute('aria-pressed',md==='look');bC.setAttribute('aria-pressed',md==='cause');kick()}
+ bL.onclick=()=>{unfocus();setMode('look')};bC.onclick=()=>{unfocus();setMode('cause')};
+ function hit(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,c=cam();
+   if(foc>=0){const b=bigRect();if(x>=b.x&&x<=b.x+b.w&&y>=b.y&&y<=b.y+b.h)return foc}
+   for(let k=M.length-1;k>=0;k--){if(k===foc)continue;const q=scr(rect(k),c);if(x>=q.x&&x<=q.x+q.w&&y>=q.y&&y<=q.y+q.h)return k}return -1}
+ const dms=v=>{const a=Math.abs(v);return a.toFixed(2)+'°'};
+ function focus(k){foc=k;big=new Image();big.onload=kick;big.src='fg/l/'+M[k].i+'.jpg';bump(.002);
+   const m=M[k];info.textContent='';
+   const add=t=>{const s=document.createElement('span');s.className='lab';s.textContent=t;info.appendChild(s)};
+   add(m.place||'Origin not stated');if(m.lat!=null)add(`${dms(m.lat)} ${m.lat>=0?'N':'S'}, ${dms(m.lon)} ${m.lon>=0?'E':'W'}`);add(m.cause||'cause not stated');
+   info.hidden=false;info.style.opacity=0;kick()}
+ function unfocus(){if(foc<0)return;foc=-1;fz=0;info.hidden=true;draw()}
+ let closing=false;function fzOut(){if(closing)return;closing=true;let ln=0;info.style.opacity=0;const step=n=>{const dt=ln?Math.min(50,n-ln):16;ln=n;fz=Math.max(0,fz-dt/1100);draw();if(fz>0)requestAnimationFrame(step);else{foc=-1;closing=false;info.hidden=true;draw()}};requestAnimationFrame(step)}
+ cv.addEventListener('click',e=>{const k=hit(e);if(foc>=0&&(k===foc||k<0)){fzOut();return}if(k>=0){if(foc>=0)fz=.4;closing=false;focus(k)}});
+ cv.addEventListener('pointermove',e=>{if(foc>=0)return;const k=hit(e);if(k!==hover){hover=k;cv.style.cursor=k>=0?'pointer':'';draw()}});
+ cv.addEventListener('pointerleave',()=>{hover=-1;draw()});
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&foc>=0)fzOut()});
+ new ResizeObserver(size).observe(sec);
+ Promise.resolve(JSON.parse(document.getElementById('fgData').textContent)).then(d=>{M=d;M.forEach(m=>m.v=.75+rnd()*.55);atlas.onload=()=>{ready=true;size();to=layout(mode);from=to.map(p=>({...p}));draw()};atlas.src='fg/atlas.jpg'}).catch(()=>{$('#fgNote').textContent='The field guide could not load here.'});
+}
+
+/* rsvp */
+$('#rsvp').addEventListener('submit',e=>{e.preventDefault();const v=$('#em').value.trim();
+  $('#ok').textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?'Noted on this page. This preview is not connected to a list yet.':'That email address looks incomplete.'});
+
+/* the cost of looking */
+const WH_PER_GB=810,SCREEN_W=20,ML_PER_WH=1.8,t0=performance.now();let extra=0;
+function bump(wh){extra+=wh}
+function bytes(){let b=0;try{for(const e of performance.getEntriesByType('navigation').concat(performance.getEntriesByType('resource')))b+=e.transferSize||e.encodedBodySize||0}catch(e){}return b||760000}
+const cv=$('#cv');
+function tick(){const wh=bytes()/1e9*WH_PER_GB+(performance.now()-t0)/3.6e6*SCREEN_W+extra;cv.textContent=`${wh.toFixed(4)} Wh ÷ ${(wh*ML_PER_WH).toFixed(3)} ml`}
+setInterval(tick,120);tick();
+function costNow(){const wh=bytes()/1e9*WH_PER_GB+(performance.now()-t0)/3.6e6*SCREEN_W+extra;return{wh,ml:wh*ML_PER_WH}}
+const ast=$('#ast'),why=$('#why');
+ast.onclick=()=>{why.hidden=!why.hidden;ast.setAttribute('aria-expanded',String(!why.hidden))};
+
+/* a postcard of this visit, like Dataland's token: made from where you lingered; keep it or let it evaporate */
+{
+const NAMES=['110 km','30 km','8 km','2 km','500 m','the brine','the salt','concept','symposium','objects','field guide'];
+const SECS=['concept','symposium','objects','guide'];
+/* brine to halophile to crystal: the longer a place was looked at, the saltier its pond */
+const PAL=['#4f8f8c','#6e9a6a','#97ad5e','#c9c15c','#e2a84c','#de8743','#cf6440','#c04a46','#b03a4e','#d98c9a','#efe7de'];
+const secs=new Array(11).fill(0),v0=Date.now(),trace=[],marks=[];let lastB=-2;let lastY=scrollY,dist=0,landedAt=0,startedAt=0;
+addEventListener('scroll',()=>{dist+=Math.abs(scrollY-lastY);lastY=scrollY;if(!startedAt&&cur.p>.01)startedAt=Date.now();if(!landedAt&&cur.p>=.93&&startedAt)landedAt=Date.now()},{passive:true});
+setInterval(()=>{
+  if(document.visibilityState!=='visible')return;
+  let b=-1;
+  if(cur.inDescent)b=cur.layer;
+  else{const mid=innerHeight/2;SECS.forEach((id,i)=>{const r=document.getElementById(id).getBoundingClientRect();if(r.top<mid&&r.bottom>mid)b=7+i})}
+  if(b>=0)secs[b]+=.25;
+  const tt=(Date.now()-v0)/1000,al=cur.inDescent?(cur.p>=.7?0:altAt(cur.p)):0;trace.push([tt,al,costNow().ml]);if(b!==lastB){marks.push([tt,b]);lastB=b}
+},250);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{s=Math.round(s);return s<60?s+'\u00a0s':Math.floor(s/60)+'\u00a0min\u00a0'+String(s%60).padStart(2,'0')+'\u00a0s'};
+const F="'Sublime Sep', Graphik, Inter, Helvetica, Arial, sans-serif",FD="'Sublime Sep', 'Rational Display', Figtree, Graphik, Inter, sans-serif";
+const SEPCSS='<style>@font-face{font-family:"Sublime Sep";src:url(data:font/otf;base64,T1RUTwAJAIAAAwAQQ0ZGII3IOeoAAAQ4AAAC309TLzJoLoUlAAACFAAAAGBjbWFwRpLhWQAAA6QAAAByaGVhZDEU9wwAAACkAAAANmhoZWEIaANXAAAB8AAAACRobXR4nu4AgQAAANwAAAESbWF4cABFUAAAAACcAAAABm5hbWUTSTMUAAACdAAAATBwb3N0/58AMgAABBgAAAAgAABQAABFAAAAAQAAAAEAAJaXl3RfDzz1AAMD6AAAAADnI9noAAAAAOcj2egAJP84A5IDIAAAAAcAAgAAAAAAAAH0AF0AyAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAACWAAAAlgAAAJYAAADtgAkACQAAAABAAAD6P84AMgDtgAkACQDkgABAAAAAAAAAAAAAAAAAAAARAAEAlsBkAAFAAgCigJYAAAASwKKAlgAAAFeADIA+gAAAAAAAAAAAAAAAAAAAAMAAABAAAAAAAAAAABVS1dOAMAAICJgAyD/OADIA+gAyAAAAAEAAAAAAfQCvAAAACAAAAAAAAgAZgADAAEECQABAA4AAAADAAEECQACAA4ADgADAAEECQADADQAHAADAAEECQAEAB4AUAADAAEECQAFAD4AbgADAAEECQAGAB4ArAADAAEECQAQAA4AAAADAAEECQARAA4ADgBzAHUAYgBsAGkAbQBlAFIAZQBnAHUAbABhAHIAMQAuADAAMAAwADsAVQBLAFcATgA7AHMAdQBiAGwAaQBtAGUALQBSAGUAZwB1AGwAYQByAHMAdQBiAGwAaQBtAGUAIABSAGUAZwB1AGwAYQByAFYAZQByAHMAaQBvAG4AIAAxAC4AMAAwADAAOwBHAGwAeQBwAGgAcwAgADMALgA1ACAAKAAzADUAMQAyACkAcwB1AGIAbABpAG0AZQAtAFIAZQBnAHUAbABhAHIAAAACAAAAAwAAABQAAwABAAAAFAAEAF4AAAASABAAAwACACAALgA5AFoAegCgAPciYP//AAAAIAAsADAAQQBhAKAA9yJg////4QAAAAb/wf+7/2H/TN3kAAEAAAAQAAAAAAAAAAAAAAAAAAAAQQBCAEAAAAADAAAAAAAA/5wAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAQAEAgABAQEQc3VibGltZS1SZWd1bGFyAAEBASP4DwD4HAH4HQL4GAT7EQwDr/tc+ib5tAX3BA/3HRGr+T8SAAMBAQkaKW5vdGVxdWFsY29weXJpZ2h0IG1pc3NpbmdzdWJsaW1lIFJlZ3VsYXIAAAEAAQAAIhkAQhkAEQkADwAADQEAnwABhwAARQIAAQEAAQMBBAEFAQYBBwEIAQkBCgELAQwBDQEOAQ8BEAERARIBEwEUARUBFgEXARgBGQEaARsBHAEdAR4BHwEgASEBIgEjASQBJQEmAScBKAEpASoBKwEsAS0BLgEvATABMQEyATMBNAE1ATYBNwE4ATkBOgE7ATwBPQE+AT8BQAFBAUIBQwFEAWUBlPzB+1zQrLqsoqy6rMeso8OhraKssHCmrKatr62lrLCszhLo1UHWQPcg+yD3Yyesavdm+yOsavcjPtgT/78V+C75tBX70f5899EGPvfSFfsF+zr3BQcTEAAg9xlqFRMQAAgnXAYTGgAh7was95EV+wUHEw4BFPs69wWsO++6BhMGAEJqdGnDBhMDYQXv9w4VJ/s6rfcZzQesxxUTAaEFaklFJ6zNsEmsBxMAEEDN7BUTABAQamcGEwA4QawGrdEVRc1pBxMALwH7OvMG9zr3FRVqSWbNavs6rAcT4AaBzbBKrAb3Of2DFWprB0VcBfFqBhPgAQD7OqwG0boFRawGDv3tDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OIIv3IgGv+gIgCvxM9yIVTlq7yMi8u8jKvFtOTlpbTB8OIIvW9wP3FgH4LfcZIAr7F9YV/PwG98j4oQX8MgSwqaivr22oZmdtbmdnqW6vHw57m/iIm/dMm9+bBvtsmwceoDf/DAmLDAv47BT6tRWrEwABAQEQA/hv+YEV/Ev9gQX6AgYLAA==) format("opentype");unicode-range:U+00F7}</style>';
+function stats(){
+  const total=(Date.now()-v0)/1000,order=secs.map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]);
+  const longest=order[0][0]>0?NAMES[order[0][1]]:'110 km';
+  const down=landedAt&&startedAt?(landedAt-startedAt)/1000:null;
+  const c=costNow(),now=new Date();
+  return{total,longest,down,salt:secs[5]+secs[6],thumb:dist*0.000264,wh:c.wh,ml:c.ml,now,no:String(v0%1000000).padStart(6,'0')};
+}
+/* front: the descent, white on black. Filled: altitude over time. Dotted band: time on the ground.
+   Dashed: water used, adding up. Labels sit on leader lines, never on each other */
+const LY=a=>Math.log10(a+10),LMAX=LY(110172),LMIN=LY(0);
+const DOTS='<defs><pattern id="pdots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".75" fill="#fff"/></pattern></defs>';
+function front(){
+  const st=stats(),X0=86,X1=556,Y0=70,Y1=318;
+  const pts=trace.length?trace:[[0,110172,0]],T=Math.max(10,pts[pts.length-1][0]),ML0=pts[0][2]||0,MLX=Math.max(.001,(pts[pts.length-1][2]||0)-ML0);
+  const step=Math.max(1,Math.floor(pts.length/400)),X=t=>X0+(X1-X0)*t/T,YA=a=>Y1-(Y1-Y0)*(LY(a)-LMIN)/(LMAX-LMIN),YW=m=>Y1-(Y1-Y0)*.92*Math.max(0,m-ML0)/MLX;
+  let area=`M${X0} ${Y1}`,wl='';const sel=[];for(let k=0;k<pts.length;k+=step)sel.push(pts[k]);sel.push(pts[pts.length-1]);
+  sel.forEach((p,k)=>{area+=`L${X(p[0]).toFixed(1)} ${YA(p[1]).toFixed(1)}`;wl+=(k?'L':'M')+X(p[0]).toFixed(1)+' '+YW(p[2]||0).toFixed(1)});
+  area+=`L${X(T).toFixed(1)} ${Y1}Z`;
+  const land=pts.find(p=>p[1]<=0),lx=land?X(land[0]):null,top0=sel.filter(p=>p[1]>=110000).pop()||sel[0],LBX=X(top0[0])+26+74;
+  const band=lx!==null&&X1-lx>8?`<rect x="${lx.toFixed(1)}" y="${Y0}" width="${(X1-lx).toFixed(1)}" height="${Y1-Y0}" fill="url(#pdots)" opacity=".55"/>`+(X1-lx>110?`<text x="${Math.max(lx+4,LBX+16).toFixed(1)}" y="${Y0-10}">on the ground</text>`:''):'';
+  const top=sel.filter(p=>p[1]>=110000).pop()||sel[0],mx=X(top[0]),my=YA(top[1]);
+  const dl=`<path d="M${(mx+2).toFixed(1)} ${(my-2).toFixed(1)} L${(mx+22).toFixed(1)} ${(Y0-22).toFixed(1)}" stroke="#fff" stroke-width=".6"/><text x="${(mx+26).toFixed(1)}" y="${(Y0-20).toFixed(1)}">your descent</text>`;
+  const we=sel[sel.length-1],wx=X(we[0]),wy=YW(we[2]||0);
+  const wlab=`<text x="${wx.toFixed(1)}" y="${(wy-8).toFixed(1)}" text-anchor="end" paint-order="stroke" stroke="#000" stroke-width="4">water used, ${esc(st.ml.toFixed(2))}\u00a0ml</text>`;
+  const tx=[0,.5,1].map(f=>`<line x1="${(X0+(X1-X0)*f).toFixed(1)}" y1="${Y1}" x2="${(X0+(X1-X0)*f).toFixed(1)}" y2="${Y1+5}" stroke="#fff"/><text x="${(X0+(X1-X0)*f).toFixed(1)}" y="${Y1+19}" text-anchor="middle">${esc(fmt(T*f))}</text>`).join('');
+  return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">${SEPCSS}${DOTS}
+<rect width="600" height="400" fill="#000"/>
+<g font-family="${F}" fill="#fff" font-size="10">
+${band}
+<path d="${area}" fill="#fff"/>
+<path d="${wl}" fill="none" stroke="#fff" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="${X0}" y1="${Y1}" x2="${X1}" y2="${Y1}" stroke="#fff" stroke-width="1.2"/>
+<text x="${X0-8}" y="${Y0+4}" text-anchor="end">110 km</text><text x="${X0-8}" y="${Y1}" text-anchor="end">0 m</text>
+<text transform="translate(${X0-46} ${(Y0+Y1)/2}) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600">Altitude</text>
+${dl}${wlab}${tx}
+<text x="${(X0+X1)/2}" y="${Y1+44}" text-anchor="middle" font-size="11" font-weight="600">Time on this site</text>
+</g></svg>`;
+}
+/* water and electricity, counted in squares like the per-computer chart: filled is this visit, outlined is a familiar amount */
+const NICE=[.01,.02,.05,.1,.2,.5,1,2,5,10];
+function grid(v,minU,cap,refV){const u=NICE.find(n=>n>=Math.max(minU,v/cap,refV/108))||10;return u}
+function squares(n,x0,y0,cols,sz,gap,kind){let o='';for(let k=0;k<n;k++){const x=x0+(k%cols)*(sz+gap),y=y0+Math.floor(k/cols)*(sz+gap);
+  o+=kind==='f'?`<rect x="${x}" y="${y}" width="${sz}" height="${sz}" fill="#fff"/>`:`<rect x="${x+.5}" y="${y+.5}" width="${sz-1}" height="${sz-1}" fill="none" stroke="#fff" stroke-width=".9"/>`}return o}
+function unitChart(title,val,unitName,ref,refName,notes){
+  const COLS=24,SZ=12,G=3,u=grid(val,ref.min,COLS*19,ref.v),n=Math.round(val/u),rn=Math.round(ref.v/u),RC=12;
+  const rows=Math.ceil(n/COLS);let ticks='';
+  for(let r=5;r<=rows;r+=5){const y=70+r*(SZ+G)-G-SZ/2;ticks+=`<line x1="${30+COLS*(SZ+G)+2}" y1="${y}" x2="${30+COLS*(SZ+G)+10}" y2="${y}" stroke="#fff" stroke-width=".6"/><text x="${30+COLS*(SZ+G)+13}" y="${y+3}" font-size="8.5">${esc(+(r*COLS*u).toFixed(2))}</text>`}
+  const rx=436,rrows=Math.ceil(rn/RC),ny=94+rrows*11+26;
+  return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">${SEPCSS}
+<rect width="600" height="400" fill="#000"/>
+<g font-family="${F}" fill="#fff">
+<text x="30" y="52" font-size="17" font-weight="600">${esc(title)}</text>
+${squares(n,30,70,COLS,SZ,G,'f')}${ticks}
+<text x="${rx}" y="52" font-size="12" font-weight="600">${esc(refName)}</text>
+${squares(rn,rx,70,RC,9,G-1,'o')}
+<line x1="${rx}" y1="${ny-16}" x2="572" y2="${ny-16}" stroke="#fff" stroke-width=".5"/>
+<g font-size="9.5">${notes.concat([`Each square is ${+u.toFixed(2)} ${unitName}.`]).map((t,k)=>`<text x="${rx}" y="${ny+k*15}">${esc(t)}</text>`).join('')}</g>
+<g font-size="9"><rect x="30" y="374" width="8" height="8" fill="#fff"/><text x="44" y="381">this visit</text><rect x="104.5" y="374.5" width="7" height="7" fill="none" stroke="#fff" stroke-width=".9"/><text x="118" y="381">for scale</text></g>
+</g></svg>`;
+}
+function water(){const s=stats(),tsp=s.ml/5;return unitChart(`${s.ml.toFixed(2)} ml of water`,s.ml,'ml',{v:5,min:.05},'one teaspoon, 5 ml',[`About ${tsp<1?(tsp*100).toFixed(0)+'%':tsp.toFixed(1)+' teaspoons'} of water,`,'evaporated to cool the servers','and power plants behind it.'])}
+function power(){const s=stats(),m=s.wh/0.15;return unitChart(`${s.wh.toFixed(2)} Wh of electricity`,s.wh,'Wh',{v:1.5,min:.02},'a 9 W bulb, 10 minutes',[`Enough to light a 9 W bulb`,`for about ${Math.max(1,Math.round(m))} minute${Math.max(1,Math.round(m))===1?'':'s'}.`,'Counted from the data sent','and the screen you look at.'])}
+/* back: as the series postcards; the left side tells this visit */
+function wrapText(t,n){t=t.replace(/(\d) (Wh|ml|km|m)\b/g,'$1\u00a0$2');const w=t.split(' '),L=[];let l='';w.forEach(x=>{if((l+' '+x).trim().length>n){L.push(l.trim());l=x}else l+=' '+x});if(l.trim())L.push(l.trim());if(L.length>1&&!/ /.test(L[L.length-1])){const p=L[L.length-2].split(' '),w=p.pop();L[L.length-2]=p.join(' ');L[L.length-1]=w+' '+L[L.length-1]}return L}
+function back(){
+  const s=stats(),d0=s.now.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),tm=s.now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).toLowerCase();
+  const body=`You began at 110 km${s.down?' and reached the ground in '+fmt(s.down):''}. You stayed longest at ${s.longest}, and looked closely at the salt for ${fmt(s.salt)}. Looking cost about ${s.wh.toFixed(2)} Wh and ${s.ml.toFixed(2)} ml of water.`;
+  const L=wrapText(body,48),by=372-(L.length-1)*12.5;
+  const lines=L.map((t,k)=>`<text x="15" y="${(by+k*12.5).toFixed(1)}">${esc(t)}</text>`).join('');
+  let ru='';for(let k=0;k<=50;k++){const y=31+k*6.8,big=k===0||k===50,mid=k===20||k===40;ru+=`<line x1="285" y1="${y.toFixed(1)}" x2="${big?314:mid?(k===40?314:305):297}" y2="${y.toFixed(1)}" stroke="#111" stroke-width="${big||mid?1.2:.6}"/>`}
+  return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">${SEPCSS}
+<rect width="600" height="400" fill="#efefef"/>
+<g font-family="${F}" fill="#111">
+<text x="15" y="38" font-size="12.5" font-weight="600">Your visit, manufacturedsublime.com</text>
+<text x="15" y="53" font-size="12.5" font-weight="600">${esc(d0)}, ${esc(tm)}</text>
+<g font-size="9.4">${lines}</g>
+${ru}
+<path d="M534 28 L572 92 L496 92 Z" fill="none" stroke="#111" stroke-width="5.5" stroke-linejoin="miter"/>
+<circle cx="534" cy="71" r="5.6" fill="#111"/>
+<text x="534" y="111" font-size="9.5" text-anchor="middle">Stamp Here</text>
+<g font-family="${FD}" font-weight="700" font-size="13" text-anchor="end" letter-spacing="-.2"><text x="572" y="347">the</text><text x="572" y="358.5">manufactured</text><text x="572" y="370">sublime</text></g>
+</g></svg>`;
+}
+const pf=$('#pcFront'),pb=$('#pcBack'),pw=$('#pcWater'),pp=$('#pcPower'),wrap=$('#pcWrap'),note=$('#pcNote'),keepB=$('#pcKeep'),evapB=$('#pcEvap');
+let gone=false;
+function render(){if(gone)return;pf.innerHTML=front();pb.innerHTML=back();pw.innerHTML=water();pp.innerHTML=power()}
+let pcSeen=false;setInterval(()=>{if(pcSeen&&document.visibilityState==='visible')render()},2000);
+new IntersectionObserver(es=>{pcSeen=es.some(e=>e.isIntersecting);if(pcSeen)render()},{threshold:.05}).observe($('#postcard'));
+render();
+let dl=null;
+(async()=>{try{if(window.claude&&claude.use)dl=await claude.use('downloads')}catch(e){}})();
+keepB.onclick=async()=>{
+  render();
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 820" width="1220" height="820"><rect width="1220" height="820" fill="#000"/>${front().replace('<svg','<svg x="0" y="0"')}${back().replace('<svg','<svg x="620" y="0"')}${water().replace('<svg','<svg x="0" y="420"')}${power().replace('<svg','<svg x="620" y="420"')}</svg>`;
+  const name=`manufactured-sublime-postcard-${stats().no}.svg`;
+  if(dl){try{await dl.save({filename:name,data:svg});note.textContent='Kept.'}catch(e){note.textContent=e&&e.code==='declined'?'Not saved.':'Saving is not available here.'}return}
+  if(window.claude){note.textContent='Saving is not available here.';return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));a.download=name;a.click();note.textContent='Kept.';
+};
+/* add this visit's card to the cart (prototype): the front, as drawn now, becomes its thumbnail */
+$('#pcCart').onclick=()=>{
+  render();const st=stats(),svg=front();
+  let thumb='d0.jpg';const u='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg).replace(/'/g,'%27');if(u.length<400000)thumb=u;
+  const d=st.now.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  window.TMSCart&&TMSCart.add({id:'pc-'+Date.now().toString(36),name:'your postcard',sub:`printed from your visit, ${d}, 6 × 4 in`,price:5,thumb});
+  note.textContent='In your cart. We print it on uncoated card and post it.'};
+function evap(){
+  wrap.classList.add('evap');note.textContent='';bump(.0004);
+  setTimeout(()=>{gone=true;pf.innerHTML='';pb.innerHTML='';pw.innerHTML='';pp.innerHTML='';wrap.classList.remove('evap');wrap.classList.add('empty');note.textContent='It evaporated. Nothing was kept.';keepB.hidden=true;$('#pcCart').hidden=true;evapB.textContent='make another';evapB.onclick=again},2600);
+}
+function again(){gone=false;wrap.classList.remove('empty');keepB.hidden=false;$('#pcCart').hidden=false;evapB.textContent='let it evaporate';evapB.onclick=evap;note.textContent='';render()}
+evapB.onclick=evap;
+}
+
+frame();
+}
+</script>
