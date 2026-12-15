@@ -201,15 +201,19 @@ nav.top button.cartb:hover,nav.top button.cartb:focus-visible{background:#fff;co
 #objNote{max-width:1240px;margin:14px auto 0;color:var(--mute);font-size:14px;min-height:1.4em}
 /* field guide */
 #guide{position:relative;height:calc(100vh + 40px);height:calc(100svh + 40px);min-height:600px;background:#000;color:#fff;overflow:hidden}
-#fgc{position:absolute;inset:0;width:100%;height:100%;display:block}
+#guestbook{position:relative;height:100vh;height:100svh;min-height:600px;background:#000;color:#fff;overflow:hidden}
+#gbc,#fgc{position:absolute;inset:0;width:100%;height:100%;display:block}
 .fghead{position:absolute;left:0;right:0;top:calc(clamp(48px,8vh,92px) + env(safe-area-inset-top,0px));display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;pointer-events:none}
 .fghead h2{font-size:clamp(36px,4.4vw,64px);color:#fff;margin:0}
 .fghead .tog{pointer-events:auto;margin-bottom:6px}
-#guide .tog button{border-color:#fff;color:#fff;background:transparent}
-#guide .tog button[aria-pressed=true]{background:#fff;color:#000}
-#fgNote{position:absolute;left:0;bottom:calc(22px + env(safe-area-inset-bottom,0px));margin:0;line-height:1.4;max-width:640px;font-size:13px;color:rgba(255,255,255,.72);pointer-events:none}
-#fgInfo{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:3px;transform:translateY(-100%);transition:opacity .9s ease;pointer-events:none}
-#fgInfo .lab{background:#fff;color:#000;margin:0}
+#guide .tog button,#guestbook .tog button{border-color:#fff;color:#fff;background:transparent}
+#guide .tog button[aria-pressed=true],#guestbook .tog button[aria-pressed=true]{background:#fff;color:#000}
+#fgNote,#gbNote{position:absolute;left:0;bottom:calc(22px + env(safe-area-inset-bottom,0px));margin:0;line-height:1.4;max-width:640px;font-size:13px;color:rgba(255,255,255,.72);pointer-events:none}
+#fgInfo,#gbInfo{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:3px;transform:translateY(-100%);transition:opacity .9s ease;pointer-events:none}
+#fgInfo .lab,#gbInfo .lab{background:#fff;color:#000;margin:0}
+#gbTest{background:#fff;color:#000;pointer-events:none;margin-bottom:6px}
+#gbNote{transition:opacity .6s}
+@media(max-width:699px){#gbInfo{transform:none}}
 /* field guide preview */
 .fg-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;max-width:1240px;margin:0 auto 20px}
 .tog{display:flex;gap:4px}
@@ -268,7 +272,7 @@ footer .fbot p{font-size:12px;color:#888;margin:0}
 
 <div id="cur" aria-hidden="true"><b>÷</b></div>
 <div id="load"><p class="d">the manufactured sublime</p><p id="altv" aria-live="off">110,172 m</p><div id="bar"><i></i></div></div>
-<nav class="top" id="nav" aria-label="Sections"><a href="#concept">concept</a><a href="#symposium">symposium</a><a href="#objects">objects</a><a href="#guide">field guide</a><button class="cartb" type="button" data-cart aria-label="Open cart">cart (<span data-count>0</span>)</button></nav>
+<nav class="top" id="nav" aria-label="Sections"><a href="#concept">concept</a><a href="#symposium">symposium</a><a href="#objects">objects</a><a href="#guide">field guide</a><a href="#guestbook">guest book</a><button class="cartb" type="button" data-cart aria-label="Open cart">cart (<span data-count>0</span>)</button></nav>
 
 <div id="scrim"></div>
 <aside id="cart" aria-label="Cart" aria-hidden="true">
@@ -367,12 +371,20 @@ footer .fbot p{font-size:12px;color:#888;margin:0}
   <div class="pcbtn"><button id="pcKeep" class="go" type="button">keep it</button><button id="pcEvap" class="ghost" type="button">let it evaporate</button><button id="pcCart" class="go" type="button">print &amp; post it, $5</button><p id="pcNote" aria-live="polite"></p></div>
 </section>
 
+<section id="guestbook" aria-label="Guest book">
+  <canvas id="gbc" aria-label="Every postcard a visitor kept, arranged as a cloud. Click one to open it."></canvas>
+  <div class="fghead gut"><h2 class="d">guest book</h2>
+    <div class="tog" id="gbTog" role="group" aria-label="Arrange"><button id="gLook" type="button" aria-pressed="true">by look</button><button id="gCost" type="button" aria-pressed="false">by cost</button></div><span id="gbTest" class="lab" hidden>test data</span></div>
+  <p id="gbNote" class="gut">Every postcard a visitor kept. By look, a machine places them by the shape of each visit alone. By cost, they regroup by the water and power each one used. Click one to open it.</p>
+  <div id="gbInfo" hidden></div>
+</section>
+
 <footer class="gut">
   <div class="fcols">
     <p class="d ftitle"><span>the</span><span>manufactured</span><span>sublime</span></p>
     <div><h4>Symposium &amp; book release</h4><p>Dec.11.2027 ÷ 6:00–8:00pm</p><p>Field Book ÷ 12 Weir St</p><p>Silver Lake, CA</p></div>
     <div><h4>Attend</h4><p>Free ÷ RSVP required</p><p>manufacturedsublime.com</p><p><a href="#symposium">rsvp</a></p></div>
-    <div><h4>On this site</h4><p><a href="#concept">concept</a></p><p><a href="#symposium">symposium</a></p><p><a href="#objects">objects</a></p><p><a href="#postcard">your postcard</a></p><p><a href="#guide">field guide</a></p></div>
+    <div><h4>On this site</h4><p><a href="#concept">concept</a></p><p><a href="#symposium">symposium</a></p><p><a href="#objects">objects</a></p><p><a href="#postcard">your postcard</a></p><p><a href="#guide">field guide</a></p><p><a href="#guestbook">guest book</a></p></div>
     <div><h4>Image credits</h4><p>Great Salt Lake, from the International Space Station: NASA</p><p>Mississippi River delta, Landsat 7: NASA Earth Observatory</p><p>Descent: NASA Earth Observatory (Landsat 8) ÷ Google Earth ÷ salt close-up: thefullonmonet, Pexels</p><p>Field guide: photographs from the book, each © its maker</p></div>
   </div>
   <div class="fbot"><p>© 2026 The Manufactured Sublime. All rights reserved.</p><p>No part of this site may be reproduced without permission. Third-party images remain the property of their owners.</p><p><a class="fup" href="#descent">back to the top</a></p></div>
@@ -804,9 +816,15 @@ function stats(){
    Dashed: water used, adding up. Labels sit on leader lines, never on each other */
 const LY=a=>Math.log10(a+10),LMAX=LY(110172),LMIN=LY(0);
 const DOTS='<defs><pattern id="pdots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".75" fill="#fff"/></pattern></defs>';
-function front(){
-  const st=stats(),X0=86,X1=556,Y0=70,Y1=318;
-  const pts=trace.length?trace:[[0,110172,0]],T=Math.max(10,pts[pts.length-1][0]),ML0=pts[0][2]||0,MLX=Math.max(.001,(pts[pts.length-1][2]||0)-ML0);
+/* one visit as a record: what the cards are drawn from, here and in the guest book */
+function thin(tr,n){const m=tr.length,out=[];if(!m)return out;const step=Math.max(1,(m-1)/(n-1));for(let k=0;k<m;k+=step){const p=tr[Math.round(k)];out.push([+p[0].toFixed(1),Math.round(p[1]),+(p[2]||0).toFixed(4)])}
+  const l=tr[m-1];if(out[out.length-1][0]!==+l[0].toFixed(1))out[out.length-1]=[+l[0].toFixed(1),Math.round(l[1]),+(l[2]||0).toFixed(4)];return out.slice(0,n)}
+function rec(full){const s=stats();if(full)return{...s,date:s.now.toISOString(),trace};
+  const r1=x=>+x.toFixed(1),r4=x=>+x.toFixed(4);
+  return{no:s.no,date:s.now.toISOString(),total:r1(s.total),down:s.down==null?null:r1(s.down),ml:r4(s.ml),wh:r4(s.wh),salt:r1(s.salt),longest:s.longest,trace:thin(trace,120)}}
+function front(st){
+  const X0=86,X1=556,Y0=70,Y1=318;
+  const pts=st.trace&&st.trace.length?st.trace:[[0,110172,0]],T=Math.max(10,pts[pts.length-1][0]),ML0=pts[0][2]||0,MLX=Math.max(.001,(pts[pts.length-1][2]||0)-ML0);
   const step=Math.max(1,Math.floor(pts.length/400)),X=t=>X0+(X1-X0)*t/T,YA=a=>Y1-(Y1-Y0)*(LY(a)-LMIN)/(LMAX-LMIN),YW=m=>Y1-(Y1-Y0)*.92*Math.max(0,m-ML0)/MLX;
   let area=`M${X0} ${Y1}`,wl='';const sel=[];for(let k=0;k<pts.length;k+=step)sel.push(pts[k]);sel.push(pts[pts.length-1]);
   sel.forEach((p,k)=>{area+=`L${X(p[0]).toFixed(1)} ${YA(p[1]).toFixed(1)}`;wl+=(k?'L':'M')+X(p[0]).toFixed(1)+' '+YW(p[2]||0).toFixed(1)});
@@ -853,8 +871,8 @@ ${squares(rn,rx,70,RC,9,G-1,'o')}
 <g font-size="9"><rect x="30" y="374" width="8" height="8" fill="#fff"/><text x="44" y="381">this visit</text><rect x="104.5" y="374.5" width="7" height="7" fill="none" stroke="#fff" stroke-width=".9"/><text x="118" y="381">for scale</text></g>
 </g></svg>`;
 }
-function water(){const s=stats(),tsp=s.ml/5;return unitChart(`${s.ml.toFixed(2)} ml of water`,s.ml,'ml',{v:5,min:.05},'one teaspoon, 5 ml',[`About ${tsp<1?(tsp*100).toFixed(0)+'%':tsp.toFixed(1)+' teaspoons'} of water,`,'evaporated to cool the servers','and power plants behind it.'])}
-function power(){const s=stats(),m=s.wh/0.15;return unitChart(`${s.wh.toFixed(2)} Wh of electricity`,s.wh,'Wh',{v:1.5,min:.02},'a 9 W bulb, 10 minutes',[`Enough to light a 9 W bulb`,`for about ${Math.max(1,Math.round(m))} minute${Math.max(1,Math.round(m))===1?'':'s'}.`,'Counted from the data sent','and the screen you look at.'])}
+function water(s){const tsp=s.ml/5;return unitChart(`${s.ml.toFixed(2)} ml of water`,s.ml,'ml',{v:5,min:.05},'one teaspoon, 5 ml',[`About ${tsp<1?(tsp*100).toFixed(0)+'%':tsp.toFixed(1)+' teaspoons'} of water,`,'evaporated to cool the servers','and power plants behind it.'])}
+function power(s){const m=s.wh/0.15;return unitChart(`${s.wh.toFixed(2)} Wh of electricity`,s.wh,'Wh',{v:1.5,min:.02},'a 9 W bulb, 10 minutes',[`Enough to light a 9 W bulb`,`for about ${Math.max(1,Math.round(m))} minute${Math.max(1,Math.round(m))===1?'':'s'}.`,'Counted from the data sent','and the screen you look at.'])}
 /* back: as the series postcards; the left side tells this visit */
 function wrapText(t,n){t=t.replace(/(\d) (Wh|ml|km|m)\b/g,'$1\u00a0$2');const w=t.split(' '),L=[];let l='';w.forEach(x=>{if((l+' '+x).trim().length>n){L.push(l.trim());l=x}else l+=' '+x});if(l.trim())L.push(l.trim());if(L.length>1&&!/ /.test(L[L.length-1])){const p=L[L.length-2].split(' '),w=p.pop();L[L.length-2]=p.join(' ');L[L.length-1]=w+' '+L[L.length-1]}return L}
 function back(){
@@ -878,23 +896,25 @@ ${ru}
 }
 const pf=$('#pcFront'),pb=$('#pcBack'),pw=$('#pcWater'),pp=$('#pcPower'),wrap=$('#pcWrap'),note=$('#pcNote'),keepB=$('#pcKeep'),evapB=$('#pcEvap');
 let gone=false;
-function render(){if(gone)return;pf.innerHTML=front();pb.innerHTML=back();pw.innerHTML=water();pp.innerHTML=power()}
+function render(){if(gone)return;const v=rec(true);pf.innerHTML=front(v);pb.innerHTML=back();pw.innerHTML=water(v);pp.innerHTML=power(v)}
 let pcSeen=false;setInterval(()=>{if(pcSeen&&document.visibilityState==='visible')render()},2000);
 new IntersectionObserver(es=>{pcSeen=es.some(e=>e.isIntersecting);if(pcSeen)render()},{threshold:.05}).observe($('#postcard'));
 render();
 let dl=null;
 (async()=>{try{if(window.claude&&claude.use)dl=await claude.use('downloads')}catch(e){}})();
 keepB.onclick=async()=>{
-  render();
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 820" width="1220" height="820"><rect width="1220" height="820" fill="#000"/>${front().replace('<svg','<svg x="0" y="0"')}${back().replace('<svg','<svg x="620" y="0"')}${water().replace('<svg','<svg x="0" y="420"')}${power().replace('<svg','<svg x="620" y="420"')}</svg>`;
-  const name=`manufactured-sublime-postcard-${stats().no}.svg`;
+  render();const v=rec(true);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 820" width="1220" height="820"><rect width="1220" height="820" fill="#000"/>${front(v).replace('<svg','<svg x="0" y="0"')}${back().replace('<svg','<svg x="620" y="0"')}${water(v).replace('<svg','<svg x="0" y="420"')}${power(v).replace('<svg','<svg x="620" y="420"')}</svg>`;
+  const name=`manufactured-sublime-postcard-${v.no}.svg`;
+  /* the guest book keeps only the numbers needed to redraw the cards, never the file */
+  gb.keep(rec(false)).catch(()=>{note.textContent=(note.textContent?note.textContent+' ':'')+'The guest book could not be reached.'});
   if(dl){try{await dl.save({filename:name,data:svg});note.textContent='Kept.'}catch(e){note.textContent=e&&e.code==='declined'?'Not saved.':'Saving is not available here.'}return}
   if(window.claude){note.textContent='Saving is not available here.';return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));a.download=name;a.click();note.textContent='Kept.';
 };
 /* add this visit's card to the cart (prototype): the front, as drawn now, becomes its thumbnail */
 $('#pcCart').onclick=()=>{
-  render();const st=stats(),svg=front();
+  render();const st=stats(),svg=front(rec(true));
   let thumb='d0.jpg';const u='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg).replace(/'/g,'%27');if(u.length<400000)thumb=u;
   const d=st.now.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
   window.TMSCart&&TMSCart.add({id:'pc-'+Date.now().toString(36),name:'your postcard',sub:`printed from your visit, ${d}, 6 × 4 in`,price:5,thumb});
@@ -905,6 +925,133 @@ function evap(){
 }
 function again(){gone=false;wrap.classList.remove('empty');keepB.hidden=false;$('#pcCart').hidden=false;evapB.textContent='let it evaporate';evapB.onclick=evap;note.textContent='';render()}
 evapB.onclick=evap;
+/* guest book: every postcard a visitor kept, as one cloud on black, like the field guide. By look: placed by the
+   shape of the visit (how much of it was the descent, how long it lasted). By cost: by the water and power it used.
+   Storage keeps only the numbers to redraw the cards: no names, emails or addresses.
+   Shared storage is a Supabase table. Fill in GB_URL and GB_KEY (the project's public anon or publishable key) to
+   turn it on; until then each browser keeps its own guest book. Table, run once in the Supabase SQL editor:
+     create table visits (id bigint generated always as identity primary key, created_at timestamptz default now(),
+       rec jsonb not null check (octet_length(rec::text) < 12000));
+     alter table visits enable row level security;
+     create policy "anyone reads" on visits for select using (true);
+     create policy "anyone adds" on visits for insert with check (true);                                        */
+const GB_URL='',GB_KEY='';
+const gb=(()=>{
+ const sec=$('#guestbook'),cv=$('#gbc'),ctx=cv.getContext('2d'),info=$('#gbInfo'),bL=$('#gLook'),bC=$('#gCost'),tog=$('#gbTog'),gnote=$('#gbNote'),NOTE=gnote.textContent,curEl=$('#cur');
+ const RM=matchMedia('(prefers-reduced-motion: reduce)'),LKEY='tms-guestbook',CAP=300;
+ const store={shared:!!(GB_URL&&GB_KEY),
+  hd(){const h={apikey:GB_KEY};if(!/^sb_/.test(GB_KEY))h.Authorization='Bearer '+GB_KEY;return h},
+  async list(){if(this.shared){const r=await fetch(GB_URL.replace(/\/$/,'')+'/rest/v1/visits?select=rec&order=id.desc&limit='+CAP,{headers:this.hd()});if(!r.ok)throw new Error(r.status);return(await r.json()).map(x=>x.rec)}
+   try{return JSON.parse(localStorage.getItem(LKEY))||[]}catch(e){return[]}},
+  async add(v){if(this.shared){const r=await fetch(GB_URL.replace(/\/$/,'')+'/rest/v1/visits',{method:'POST',headers:{...this.hd(),'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({rec:v})});if(!r.ok)throw new Error(r.status);return}
+   let a=[];try{a=JSON.parse(localStorage.getItem(LKEY))||[]}catch(e){}a.unshift(v);localStorage.setItem(LKEY,JSON.stringify(a.slice(0,CAP)))}};
+ /* records come from other visitors: keep only well-formed numbers before anything is drawn from them */
+ const num=(x,d)=>{x=Number(x);return isFinite(x)?x:d};
+ function clean(r){if(!r||typeof r!=='object')return null;const d=new Date(r.date);if(isNaN(d))return null;
+  const total=Math.max(1,num(r.total,1)),dn=r.down==null||!isFinite(Number(r.down))?null:Math.max(0,Math.min(total,Number(r.down)));
+  const tr=Array.isArray(r.trace)?r.trace.slice(0,120).filter(p=>Array.isArray(p)).map(p=>[Math.max(0,num(p[0],0)),Math.max(0,Math.min(110172,num(p[1],0))),Math.max(0,num(p[2],0))]):[];
+  return{no:String(r.no==null?'':r.no).replace(/\D/g,'').slice(-6).padStart(6,'0'),date:d.toISOString(),now:d,total,down:dn,ml:Math.max(0,num(r.ml,0)),wh:Math.max(0,num(r.wh,0)),salt:Math.max(0,num(r.salt,0)),longest:NAMES.includes(r.longest)?r.longest:'110 km',trace:tr}}
+ const seeded=n=>{let s=(Math.abs(Math.floor(n))%2147483646)+1;return()=>(s=s*16807%2147483647)/2147483647};
+ /* which card a visit shows is fixed by its number: front about 55%, water and electricity about 22% each */
+ function prep(v){const r=seeded(parseInt(v.no,10)*31+7);r();const u=r();v.kind=u<.55?'front':u<.775?'water':'power';v.sz=.8+r()*.4;v.jx=r()-.5;v.jy=r()-.5;v.im={};v.bmp=null;return v}
+ let V=[],W=0,H=0,DPR=1,mode='look',from=[],to=[],tw=1,t0=0,hover=-1,foc=-1,fz=0,closing=false,nb=[],axes=null,vis=false,kept=null,test=false;
+ const svgOf=(v,k)=>k==='front'?front(v):k==='water'?water(v):power(v);
+ function imgOf(v,k){let i=v.im[k];if(!i){i=v.im[k]=new Image();i.onload=()=>{if(k===v.kind&&!v.bmp){const c=document.createElement('canvas');c.width=240;c.height=160;c.getContext('2d').drawImage(i,0,0,240,160);v.bmp=c}kick()};
+  i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svgOf(v,k))}return i}
+ const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,lerp=(a,b,e)=>a+(b-a)*e;
+ function area(){return{x0:W*.07,x1:W*.93,y0:H*(W<700?.3:.27),y1:H*(W<700?.8:.84)}}
+ function base(A){let b=W<700?62:90;const need=V.length*b*b/1.5*2.4,have=(A.x1-A.x0)*(A.y1-A.y0);if(need>have)b*=Math.sqrt(have/need);return Math.max(26,b)}
+ function span(a){let lo=Math.min(...a),hi=Math.max(...a);if(hi-lo<.5){const m=(lo+hi)/2;lo=m-.25;hi=m+.25}return[lo,hi]}
+ function layout(md){const A=area(),b=base(A);let fx,fy;axes=null;
+  if(md==='look'){const lt=V.map(v=>Math.log(v.total)),[lo,hi]=span(lt);fx=V.map(v=>v.down==null?0:Math.min(1,v.down/v.total));fy=lt.map(t=>1-(t-lo)/(hi-lo))}
+  else{const lm=V.map(v=>Math.log10(Math.max(.001,v.ml))),lw=V.map(v=>Math.log10(Math.max(.001,v.wh))),[mlo,mhi]=span(lm),[wlo,whi]=span(lw);
+   fx=lm.map(t=>(t-mlo)/(mhi-mlo));fy=lw.map(t=>1-(t-wlo)/(whi-wlo));
+   const X=f=>A.x0+f*(A.x1-A.x0),Y=f=>A.y0+f*(A.y1-A.y0);axes=[];
+   [[1,'1 ml'],[5,'1 teaspoon']].forEach(([m,t])=>{const f=(Math.log10(m)-mlo)/(mhi-mlo);if(f>=0&&f<=1)axes.push({v:1,p:X(f),t})});
+   const f=1-(Math.log10(1.5)-wlo)/(whi-wlo);if(f>=0&&f<=1)axes.push({v:0,p:Y(f),t:'a 9 W bulb, 10 min'})}
+  const P=V.map((v,k)=>{const w=b*v.sz,h=w/1.5;return{x:A.x0+w/2+clamp(fx[k]+v.jx*.05)*(A.x1-A.x0-w),y:A.y0+h/2+clamp(fy[k]+v.jy*.05)*(A.y1-A.y0-h),w,h}});
+  /* a few passes of overlap relaxation so the cards barely touch */
+  for(let it=0;it<8;it++){for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],c=P[j],ox=(a.w+c.w)/2+2-Math.abs(a.x-c.x),oy=(a.h+c.h)/2+2-Math.abs(a.y-c.y);
+    if(ox>0&&oy>0){if(ox<oy){const d=(a.x<c.x?-1:1)*ox/2;a.x+=d;c.x-=d}else{const d=(a.y<c.y?-1:1)*oy/2;a.y+=d;c.y-=d}}}
+   P.forEach(p=>{p.x=Math.max(A.x0+p.w/2,Math.min(A.x1-p.w/2,p.x));p.y=Math.max(A.y0+p.h/2,Math.min(A.y1-p.h/2,p.y))})}
+  return P}
+ function pos(k){const a=from[k]||to[k],b=to[k],e=ease(tw);return{x:lerp(a.x,b.x,e),y:lerp(a.y,b.y,e),w:lerp(a.w,b.w,e),h:lerp(a.h,b.h,e)}}
+ function rect(k){const p=pos(k);return{x:p.x-p.w/2,y:p.y-p.h/2,w:p.w,h:p.h}}
+ /* the opened visit: front large on the left, water upper right, electricity lower right, overlapping the front */
+ function openRects(){if(W<700){const cw=Math.min(W*.8,(H*.5)/3*1.5),ch=cw/1.5,x=(W-cw)/2,y=H*.17,g=8;
+   return{front:{x,y,w:cw,h:ch},water:{x,y:y+ch+g,w:cw,h:ch},power:{x,y:y+2*(ch+g),w:cw,h:ch},lx:x,ly:y+3*(ch+g)+4}}
+  const fw=Math.min(360,W*.34),sw=fw*250/360,fh=fw/1.5,sh=sw/1.5,ov=30*fw/360,tot=fw+sw-ov+20+230,x=Math.max(W*.06,(W-tot)/2),y=(H-fh)/2+H*.03,rx=x+fw-ov;
+  return{front:{x,y,w:fw,h:fh},water:{x:rx,y:y-sh*.45,w:sw,h:sh},power:{x:rx,y:y+fh-sh*.55,w:sw,h:sh},lx:rx+sw+20,ly:y+fh}}
+ function card(img,r,a){ctx.globalAlpha=a;if(img)ctx.drawImage(img,r.x,r.y,r.w,r.h);else{ctx.fillStyle='#0b0b0b';ctx.fillRect(r.x,r.y,r.w,r.h)}
+  ctx.strokeStyle='#444';ctx.lineWidth=1;ctx.strokeRect(r.x+.5,r.y+.5,r.w-1,r.h-1)}
+ function draw(){ctx.setTransform(DPR,0,0,DPR,0,0);ctx.globalAlpha=1;ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);if(!V.length)return;
+  const fe=ease(fz),A=area();let budget=vis?16:0;
+  if(mode==='cost'&&axes&&tw>.6){const ta=(tw-.6)/.4*(1-.8*fe);ctx.font='500 12px '+getComputedStyle(document.body).fontFamily;ctx.textBaseline='bottom';
+   axes.forEach(t=>{ctx.globalAlpha=ta*.35;ctx.strokeStyle='#fff';ctx.lineWidth=.6;ctx.setLineDash([2,4]);ctx.beginPath();
+    if(t.v){ctx.moveTo(t.p,A.y0);ctx.lineTo(t.p,A.y1)}else{ctx.moveTo(A.x0,t.p);ctx.lineTo(A.x1,t.p)}ctx.stroke();ctx.setLineDash([]);
+})}
+  for(let k=V.length-1;k>=0;k--){if(k===foc)continue;const v=V[k],r=rect(k);
+   if(!v.bmp&&!v.im[v.kind]&&budget>0){budget--;imgOf(v,v.kind)}
+   const near=foc>=0&&nb.includes(k);card(v.bmp,r,foc>=0?(near?1:1-.75*fe):1);
+   if(near&&fe>.4){ctx.globalAlpha=(fe-.4)/.6;ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(r.x-2.5,r.y-2.5,r.w+5,r.h+5)}}
+  ctx.globalAlpha=1;
+  if(mode==='cost'&&axes&&tw>.6){const ta=(tw-.6)/.4*(1-.8*fe);ctx.font='500 12px '+getComputedStyle(document.body).fontFamily;ctx.textBaseline='bottom';
+   axes.forEach(t=>{const w=ctx.measureText(t.t).width,lx=t.v?t.p-w/2-6:A.x0-4,ly=t.v?A.y1+24:t.p-3;ctx.globalAlpha=ta;ctx.fillStyle='#fff';ctx.fillRect(lx,ly-18,w+12,18);ctx.fillStyle='#000';ctx.fillText(t.t,lx+6,ly-3)});ctx.globalAlpha=1}
+  if(hover>=0&&foc<0){const r=rect(hover);ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(r.x-2.5,r.y-2.5,r.w+5,r.h+5)}
+  if(foc>=0){const v=V[foc],O=openRects(),s=rect(foc),e=fe;
+   ['front','water','power'].sort((a,b)=>(a===v.kind)-(b===v.kind)).forEach(k=>{const t=O[k],i=imgOf(v,k),ok=i.complete&&i.naturalWidth;
+    card(ok?i:(k===v.kind?v.bmp:null),{x:lerp(s.x,t.x,e),y:lerp(s.y,t.y,e),w:lerp(s.w,t.w,e),h:lerp(s.h,t.h,e)},k===v.kind?1:e)});
+   ctx.globalAlpha=1;info.style.left=Math.min(O.lx,W-230)+'px';info.style.top=O.ly+'px';info.style.opacity=fz>.92?1:0}}
+ let lastN=0,looping=false;
+ function loop(now){let go=false;const dt=lastN?Math.min(50,now-lastN):16;lastN=now;if(tw<1){tw=Math.min(1,(now-t0)/1300);go=true}
+  if(foc>=0&&!closing&&fz<1){fz=Math.min(1,fz+dt/1500);go=true}draw();if(go)requestAnimationFrame(loop);else{lastN=0;looping=false}}
+ const kick=()=>{if(!looping){looping=true;requestAnimationFrame(loop)}};
+ function size(){const r=sec.getBoundingClientRect();DPR=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;
+  if(V.length){to=layout(mode);from=to.map(p=>({...p}));tw=1}draw()}
+ function setMode(md){if(md===mode)return;from=V.map((_,k)=>pos(k));mode=md;to=layout(md);tw=RM.matches?1:0;t0=performance.now();
+  bL.setAttribute('aria-pressed',md==='look');bC.setAttribute('aria-pressed',md==='cost');kick();draw()}
+ bL.onclick=()=>{unfocus();setMode('look')};bC.onclick=()=>{unfocus();setMode('cost')};
+ function hit(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,inR=q=>x>=q.x&&x<=q.x+q.w&&y>=q.y&&y<=q.y+q.h;
+  if(foc>=0&&fz>.5){const O=openRects();if(['front','water','power'].some(k=>inR(O[k])))return 'open'}
+  for(let k=0;k<V.length;k++){if(k===foc)continue;if(inR(rect(k)))return k}return -1}
+ const lab=t=>{const s=document.createElement('span');s.className='lab';s.textContent=t;info.appendChild(s)};
+ function focus(k){foc=k;closing=false;const v=V[k],p=to[k];
+  nb=V.map((_,j)=>j).filter(j=>j!==k).sort((a,b)=>Math.hypot(to[a].x-p.x,to[a].y-p.y)-Math.hypot(to[b].x-p.x,to[b].y-p.y)).slice(0,4);
+  ['front','water','power'].forEach(c=>imgOf(v,c));bump(.002);
+  info.textContent='';lab('visitor no. '+v.no);
+  lab(v.now.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+', '+v.now.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}).toLowerCase());
+  lab(fmt(v.total)+' on this site');lab(v.down!=null?'landed in '+fmt(v.down):'never landed');lab(`${v.ml.toFixed(2)} ml ÷ ${v.wh.toFixed(2)} Wh`);
+  info.hidden=false;info.style.opacity=0;if(W<700)gnote.style.opacity=0;if(RM.matches)fz=1;kick();draw()}
+ function unfocus(){if(foc<0)return;foc=-1;fz=0;info.hidden=true;gnote.style.opacity='';draw()}
+ function fzOut(){if(closing)return;closing=true;info.style.opacity=0;gnote.style.opacity='';if(RM.matches){closing=false;unfocus();return}
+  let ln=0;const step=n=>{const dt=ln?Math.min(50,n-ln):16;ln=n;fz=Math.max(0,fz-dt/1100);draw();if(fz>0&&closing)requestAnimationFrame(step);else if(closing){foc=-1;closing=false;info.hidden=true;draw()}};requestAnimationFrame(step)}
+ cv.addEventListener('click',e=>{const k=hit(e);if(k==='open'||(foc>=0&&k<0)){fzOut();return}if(k>=0){if(foc>=0)fz=RM.matches?1:.4;focus(k)}});
+ /* the ÷ cursor stays: hovering a card only grows it, as over a link */
+ const setHover=k=>{if(k===hover)return;hover=k;curEl&&curEl.classList.toggle('big',k!==-1);cv.style.cursor=k!==-1&&!document.documentElement.classList.contains('hascur')?'pointer':'';draw()};
+ cv.addEventListener('pointermove',e=>{const k=hit(e);setHover(foc>=0?(k==='open'?-2:-1):k)});
+ cv.addEventListener('pointerleave',()=>setHover(-1));
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&foc>=0)fzOut()});
+ new ResizeObserver(size).observe(sec);
+ new IntersectionObserver(es=>{vis=es.some(e=>e.isIntersecting);if(vis)kick()},{rootMargin:'200px 0px'}).observe(sec);
+ function empty(){const e=!V.length;tog.hidden=e;gnote.textContent=e?'No postcards yet. Keep yours above to be the first.':NOTE}
+ function set(list){V=list.map(clean).filter(Boolean).sort((a,b)=>b.now-a.now).slice(0,CAP).map(prep);empty();size()}
+ /* ?seed=60 fills the guest book with made-up visits for testing, marked on screen and never saved */
+ function fake(n){const r=seeded(4242),out=[];for(let i=0;i<n;i++){const total=Math.exp(Math.log(25)+r()*Math.log(1500/25)),start=total*r()*.15,
+   down=r()<.2?null:Math.min(total-start,total*(.08+r()*.7)),wh=total/3600*20+.55+r()*.4,ml=wh*1.8,tr=[];
+   for(let j=0;j<60;j++){const t=total*j/59,al=t<start?110172:down==null?Math.max(0,Math.pow(110173,1-(t-start)/(total*1.3))-1):t<start+down?Math.max(0,Math.pow(110173,1-(t-start)/down)-1):0;tr.push([+t.toFixed(1),Math.round(al),+(ml*t/total).toFixed(4)])}
+   out.push({no:String(Math.floor(r()*1e6)).padStart(6,'0'),date:new Date(Date.now()-r()*30*864e5).toISOString(),total,down,ml,wh,salt:r()*40,longest:NAMES[Math.floor(r()*NAMES.length)],trace:tr})}return out}
+ const sd=parseInt(new URLSearchParams(location.search).get('seed'),10);
+ if(sd>0){test=true;$('#gbTest').hidden=false;set(fake(Math.min(CAP,sd)))}
+ else{set([]);store.list().then(set).catch(()=>{gnote.textContent='The guest book could not be reached.'})}
+ return{
+  /* keep: save this visit once, then let its card join the others and open it */
+  async keep(r){if(kept===r.no){const k=V.findIndex(v=>v.no===r.no&&v.mine);if(k>=0)show(k);return}
+   if(!test)await store.add(r);kept=r.no;const v=prep(clean(r));v.mine=true;
+   const old=V.map((_,k)=>pos(k));V.unshift(v);if(V.length>CAP)V.pop();empty();
+   if(foc>=0){foc=-1;fz=0;info.hidden=true}
+   to=layout(mode);from=V.map((_,k)=>k===0?to[0]:old[k-1]||to[k]);tw=RM.matches?1:0;t0=performance.now();kick();show(0)}};
+ function show(k){sec.scrollIntoView({behavior:RM.matches?'auto':'smooth'});setTimeout(()=>{fz=0;focus(k)},RM.matches?0:900)}
+})();
 }
 
 frame();
